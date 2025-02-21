@@ -165,7 +165,7 @@ Como Integrante do Centro de Pavimentação e Carros, você deve ajudar o prefei
 | 4 5<br>1 2 4<br>1 3 8<br>2 3 4<br>4 1 2<br>3 4 3 | 9<br>5<br>9<br>11<br>10 |
 | 2 1<br>1 2 1 | -1 |
 
-# Altura Mínima
+# 13 - Altura Mínima
 
 Carlitos é um entusiasta de aventuras com um amor insaciável por parques de diversões. Apesar da sua paixão vibrante, Carlitos enfrenta um desafio único: a sua estatura limitada. Enquanto planeja ansiosamente sua aventura de fim de semana, ele percebe que suas limitações verticais podem atrapalhar sua experiência no parque de diversões. Não se trata apenas de escolher um parque; trata-se de encontrar um onde ele possa aproveitar a emoção dos brinquedos.
 
@@ -181,3 +181,21 @@ Sua tarefa é ajudar Carlitos a determinar o número de passeios que ele pode de
 | ----- | --------|
 | 1 100<br>100 | 1 |
 | 6 120<br>200 90 100 123 120 169 | 3 |
+
+# 14 - _k_ pra Mais, _k_ pra Menos
+
+A vida daquele que estuda ciência da computação nem sempre é tão fácil quanto parece. Alguns dias você pode estar implementando um algoritmo revolucionário, mas em outros você acaba relendo o mesmo livro pela décima vez. Mas a todo momento estamos buscando a mesma coisa: otimizar e automatizar tarefas. Neste caso, um professor está precisando da sua ajuda para orientar seus alunos para a próxima prova. Na opinião do professor, não é fácil decidir quanto tempo eles devem passar estudando tópicos teóricos e quanto tempo eles devem passar implementando algoritmos.
+
+Essa não é a primeira vez que o professor leciona essa matéria, então a quantidade de dados disponíveis é tão grande que ele foi capaz de criar dois polinômios para descrever o desempenho final de cada aluno. Se o aluno gastar x unidades do seu tempo estudando teoria, sua nota aumentará em t(x). Se o aluno gastar x unidades do seu tempo implementando algoritmos, sua nota aumentará em p(x). De tal modo que o aluno que gastar a mesma quantidade x de tempo em cada uma das áreas terá a nota total t(x) + p(x).
+
+Acontece que recentemente um dos estudantes vem se destacando de forma imprevisível. E ele não esconde sua técnica de ninguém: “eu estudo muito mais teoria do que prática!”. O professor em questão acha que isso é uma grande mentira e, para confirmar sua suspeita, ele decidiu estimar as notas dos alunos se eles sempre estudassem mais teoria do que prática (ou mais prática do que teoria). Você pode computar o polinômio q(x) = t(x+K)+p(x−K)? Ele será capaz de descrever a nota de todos os alunos se eles mudarem sua estratégia de estudo.
+
+- **Entrada:** A entrada consiste em três linhas. Na primeira, estão dois inteiros: N, representando o grau dos polinômios t e p (1 ≤ N ≤ 105) e K (−105 ≤ K ≤ 105). Já a segunda linha contém os N + 1 coeficientes de t e a terceira linha contém os N + 1 coeficientes de p. Os coeficientes são dados em ordem crescente de grau, com o último coeficiente da linha correspondendo ao termo de grau N, sendo todos não negativos de valor no máximo 106. 
+
+- **Saída:** Seu programa deve escrever N +1 inteiros, os coeficientes do polinômio q(x) em ordem crescente de grau, módulo 998244353.
+
+| Exemplo de entrada | Exemplo de Saída |
+| ----- | --------|
+| 1 2<br>1 2<br>0 1 | 3 3 |
+| 2 0<br>1 2 3<br>4 5 6 | 5 7 9 |
+| 2 -1<br> 3 3 3<br>1 0 0 | 4 998244350 3 |
