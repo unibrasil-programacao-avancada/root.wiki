@@ -1,3 +1,4 @@
+[Calendário Acadêmico](https://www.unibrasil.com.br/wp-content/uploads/2024/12/Calendario-GRADUACAO-PRESENCIAL-2025-UNIBRASIL.pdf)
 | Dia   | Aula   | Observação |
 | :----:| :----: | :----:     |
 | 24/02 | 01     |            |
