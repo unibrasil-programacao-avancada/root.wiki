@@ -164,3 +164,20 @@ Como Integrante do Centro de Pavimentação e Carros, você deve ajudar o prefei
 | ----- | --------|
 | 4 5<br>1 2 4<br>1 3 8<br>2 3 4<br>4 1 2<br>3 4 3 | 9<br>5<br>9<br>11<br>10 |
 | 2 1<br>1 2 1 | -1 |
+
+# Altura Mínima
+
+Carlitos é um entusiasta de aventuras com um amor insaciável por parques de diversões. Apesar da sua paixão vibrante, Carlitos enfrenta um desafio único: a sua estatura limitada. Enquanto planeja ansiosamente sua aventura de fim de semana, ele percebe que suas limitações verticais podem atrapalhar sua experiência no parque de diversões. Não se trata apenas de escolher um parque; trata-se de encontrar um onde ele possa aproveitar a emoção dos brinquedos.
+
+Imagine o caleidoscópio de cores, as risadas jubilosas e a adrenalina dos passeios. Carlitos sempre foi atraído pela energia dos parques de diversões. Com o fim de semana se aproximando, ele se debruça sobre os folhetos do parque, estudando os requisitos de altura de cada passeio. O objetivo dele é maximizar sua diversão, e é aí que você entra. 
+
+Sua tarefa é ajudar Carlitos a determinar o número de passeios que ele pode desfrutar em um parque específico. Considerando sua altura e os requisitos mínimos de altura de cada passeio, orienteo a aproveitar ao máximo sua aventura no parque de diversões.
+
+- **Entrada:** Aprimeira linha contém dois n´úmeros inteiros, N e H (1 ≤ N ≤ 6 e 90 ≤ H ≤ 200), que representam a quantidade de brinquedos em um parque e a altura de Carlitos em centímetros, respectivamente. Na segunda linha da entrada, serão fornecidas as alturas mínimas A1,...,AN (90 ≤ Ai ≤ 200) de cada um dos brinquedos do parque. 
+
+- **Saída:** Seu programa deve imprimir uma única linha contendo a quantidade de brinquedos nos quais Carlitos pode ir, ou seja, a quantidade de brinquedos para os quais a altura de Carlitos é pelo menos tão grande quanto a altura mínima necessária.
+
+| Exemplo de entrada | Exemplo de Saída |
+| ----- | --------|
+| 1 100<br>100 | 1 |
+| 6 120<br>200 90 100 123 120 169 | 3 |
