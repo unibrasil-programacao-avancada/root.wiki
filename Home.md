@@ -1,1 +1,20 @@
-Welcome to the programacao-avancada wiki!
+| Dia   | Aula   | Observação |
+| :----:| :----: | :----:     |
+| 24/02 | 01     |            |
+| 25/02 | 02     |            |
+| 03/03 | --     | Feriado Nacional - Carnaval |
+| 04/03 | --     | Feriado Nacional - Carnaval |
+| 10/03 | 03     |            |
+| 11/03 | 04     |            |
+| 17/03 | 05     |            |
+| 18/03 | 06     |            |
+| 24/03 | 07     |            |
+| 25/03 | 08     |            |
+| 31/03 | 09     |            |
+| 01/04 | 10     |            |
+| 07/04 | 11     |            |
+| 08/04 | 12     |            |
+| 14/04 | 13     |            |
+| 15/04 | 14     |            |
+| 21/04 | --     | Feriado Nacional - Tiradentes |
+| 22/04 | 15     |            |
