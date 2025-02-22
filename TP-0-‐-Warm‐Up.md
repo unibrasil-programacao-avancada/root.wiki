@@ -148,7 +148,7 @@ Obter o MDC (Máximo Divisor Comum) entre dois números inteiros.
 
 # 12 - Desvio
 
-Na cidade de Nlogonia, o prefeito finalmente vai cumprir sua promessa de campanha e irá repavimentar alguns trechos de ruas. Contudo, enquanto um trecho estiver sendo repavimentado, os carros n˜ao poder˜ao us´ a-lo e portanto um desvio deve ser utilizado. 
+Na cidade de Nlogonia, o prefeito finalmente vai cumprir sua promessa de campanha e irá repavimentar alguns trechos de ruas. Contudo, enquanto um trecho estiver sendo repavimentado, os carros não poderão usá-lo e portanto um desvio deve ser utilizado. 
 
 Cada trecho de rua conecta duas esquinas na cidade, tem comprimento positivo e pode ser percorrido em ambas as direções. 
 
