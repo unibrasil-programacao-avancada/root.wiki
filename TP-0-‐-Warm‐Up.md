@@ -1,171 +1,158 @@
-# 01 - Concurso
-Considere a realização de um concurso para seleção de candidatos para v novas vagas de uma empresa. O concurso consistiu de uma prova e até 200 inscrições eram aceitas para sua realização. A identificação de cada candidato inscrito foi feita exclusivamente pelo seu número de inscrição (valor inteiro positivo). As notas obtidas pelos candidatos (de 0 a 10) foram representadas por números reais. Considerando essas informações, ajude os organizadores do concurso a calcular o resultado final. Desta forma, o seu programa deve:
+# 01 - A Tecla ENTER do Sr. King
 
-1. Ler pelo teclado o número total de inscrições n (n≤ 200) e o número de vagas v (v≤100).
-2. Conter a função preencheDados, que leia pelo teclado as informações de cada uma das n inscrições, com o número de inscrição de cada aluno e a sua respectiva nota obtida na prova. Além disso, essa função deve armazenar essas informações respectivamente em dois vetores de nomes: inscritos, formado por números inteiros e notas, formado por números reais.
-3. Conter a função classificatoria, que calcule e imprima o número total de candidatos classificados e a média das notas obtidas. A média deve ser impressa com duas casas decimais. Considere que a prova é eliminatória  e a nota de corte é 7,0 (sete). 
-4. Conter a função ranking, que imprima na tela a lista dos números de inscrição dos v(no máximo) candidatos classificados, ordenada pelo valor da nota.
-5. Se o número de candidatos classificados for menor do que v, então imprima o número de vagas ociosas.
+O renomado autor Stephen King estava dando entrada nas notas de seus alunos de literatura em um site on-line que calcula a média geral. Quando ele terminou, ele percebeu que sua tecla ENTER estava quebrada. Então, em vez de entrar
+com as notas de um aluno em cada linha separada, ele entrou em uma única linha, sem qualquer separação. Dado que o Sr. King não tem as habilidades para corrigir sua tecla ENTER imediatamente, ele precisa de você para calcular a
+média das notas de cada aluno a partir da entrada não-separada.
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| 4 10 | 3 8.50 |
-| 2341 8.9 | 2543 9.50 |
-| 2543 9.5 | 2341 8.90 |
-| 2544 5.7 | 2548 7.10 |
-| 2548 7.1 | Numero de vagas ociosas: 7 |
+Cada nota é um inteiro entre 1 e 10. Todas as notas foram escritas na base 10 sem
+zeros à esquerda. Por exemplo, se as notas do aluno do Sr. King fossem 3, 10, 1 e 10, elas seriam
+entrou como "310110".
 
-# 02 - Contador de Vogais
+- **Entrada:** A entrada consiste em uma única linha que contém uma string S não-vazia de no máximo 100 dígitos de base 10.
+Existe uma única maneira de particionar S em uma lista de substrings, de forma que cada substring represente inteiros entre 1 e 10 na base 10 sem zeros à esquerda.
 
-Implemente um programa que leia caracteres da entrada padrão (um por vez) até encontrar um ponto ('.'). Seu programa deve informar o total de ocorrências de vogais no texto e para cada uma delas, o número e a frequência de ocorrências no texto. A frequência consiste na razão entre o total de ocorrências da vogal e o total de caracteres digitados. Antes do cálculo da frequência de cada vogal, seu programa deve converteras letras maiúsculas do texto, se existirem, em minúsculas. Considere que qualquer texto é terminado por um ponto e não usa acentos. O valor do total de vogais e o número de ocorrências para cada vogal, devem ser exibidos como inteiros e os valores das frequências, como valores reais com 2 casas decimais. A saída do seu programa deve seguir exatamente o padrão ilustrado no exemplo de saída aseguir.
+- **Saída:** Retorne um número racional representando a média das notas do aluno cuja notas o Sr. King entrou como S. O resultado deve ser retornado como um número decimal com exatamente dois dígitos após o ponto, arredondado se necessário.
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| Os 4 modulos do curso de programacao, com duracao de 3 meses cada um, termina em dezembro. | Total de ocorrencias: 31<br>(a, 8, 0.09) (e, 8, 0.09) (i, 1, 0.01) (o, 10, 0.11) (u, 4, 0.04) |
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/return-king-samples.png)
 
-# 03 - Dias entre Datas
+# 02 - Aritmética com Morse
 
-Faça um programa que calcule o número total de dias entre duas datas dadas. As dadas informadas são valores inteiros que representam respectivamente dia, mês e ano. Se o ano é bissexto, ele tem um total de 366 dias. Um ano é bissexto quando ele é divisível por 4. No entanto, quando ele termina por dois zeros será bissexto se for divisível por 400. Considere que as datas informadas são válidas, ou seja, a entrada sempre respeitará os valores possíveis para dia, mês e ano.
+O código Morse é um método usado para transmitir mensagens de texto como uma série de pontos "." e traços "-". Por exemplo, a letra "A" é representada por ".-" e a letra "B" por "-...". Este código foi usado por vários anos no exército e em aplicações civis, mas você o usará para fazer contas. 
 
-- **Entrada:** 6 números inteiros positivos indicando dia, mês e ano da data inicial e final informadas.
+Com isso em mente, atribuímos valores a pontos e traços e, para economizar espaço, usamos dois caracteres adicionais. A tabela a seguir mostra os quatro caracteres permitidos e seus valores.
 
-- **Saída:** o total de dias entre as duas datas.
+<table>
+<tr><td>Caracter</td><td>Valor</td></tr>
+<tr><td>.</td><td>1</td></tr>
+<tr><td>-</td><td>5</td></tr>
+<tr><td>:</td><td>2</td></tr>
+<tr><td>=</td><td>10</td></tr>
+</table>
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| 4 4 2015 7 5 2018 | 1129 |
-| 30 1 2010 24 4 2019 | 3371 |
-| 2 3 2016 24 3 2016 | 22 |
+Um número Morse é uma sequência que contém apenas os quatro caracteres acima; seu valor é a soma do
+valores atribuídos a cada caractere individual. Como exemplo, o valor de "=.-.." é 10 + 1 + 5 + 1 + 1 = 18. Observe que cada número Morse representa um valor único, mas existem valores que podem ser representado com vários números Morse. Por exemplo, existem três números Morse com o valor 3: "... ", ".:" e ":.".
 
-# 04 - Diferença de Textos
-Elabore um programa que leia do teclado dois textos quaisquer de até 100 caracteres. Os textos digitados, com tamanhos n e m, (n,m ≤ 100), devem terminar com um caracter de quebra de linha ('\n') cada um.  Se o primeiro texto digitado ocorrer completamente no segundo, ele deve ser suprimido do segundo. Se houver mais de uma ocorrência do primeiro texto no segundo, apenas a primeira deve ser removida. Caso nenhuma ocorrência seja identificada, o segundo texto permanece o mesmo. Considere os textos sem acentuação.
+Bem, os números estão prontos. Para formar expressões, também precisamos de operadores. Consideramos dois operadores aritméticos: "+" representa adição, enquanto "*" representa multiplicação. Uma expressão Morse é uma sequência de strings que intercalam números e operadores Morse, que começam e terminam com um número Morse e contém pelo menos um operador. Expressões Morse podem ser avaliadas substituindo cada número Morse por seu valor e, em seguida, avaliando a expressão matemática obtida usando o operadores de precedência e associatividade comuns. Por exemplo, o valor da expressão Morse "=.-.. + ... * :." é 18 + 3 x 3 = 18 + (3 x 3) = 27. Dada uma expressão Morse, imprima seu valor.
 
-- **Entrada:**  Sua entrada deverá conter dois textos de tamanhos n e m, terminados pelo caracter de quebra de linha ('\n'). 
+- **Entrada:** A primeira linha contém um número inteiro N (1 <= N <= 4) representando o número de operadores no expressão Morse. A segunda linha contém 2N + 1 strings não-vazias representando a expressão Morse. A linha intercala números e operadores Morse, sendo a primeira e a última string correspondente a números Morse. Cada número Morse tem no máximo 7 caracteres, onde cada caractere é ".", "-", ":" ou "=". Cada operador é "+" ou "*".
 
-- **Saída:** A impressão do segundo texto fornecido como entrada, com a primeira ocorrência do primeiro texto suprimida, se ela existir. Caso contrário, imprimir o texto tal como foi fornecido pela entrada.
+- **Saída:** Retorne um número inteiro representando o valor da expressão Morse.
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| ana<br>banana| bna |
-| segunda prova<br>segunda avaliacao de programacao. | segunda avaliacao de programacao. |
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/morse-samples.png)
 
-# 05 - Distância de Hamming
+# 03 - Competição
 
-O problema da distância de Hamming (criada por Richard Hamming) consiste em encontrar o número de posições em que duas sequências de bits de mesmo tamanho diferem. Considere ao invés de sequências de bits, dois números inteiros
-positivos de exatamente 5 algarismos cada. Faça um programa que calcule a distância de Hamming entre esses dois números, indicando o número de algarismos que diferem em suas posições correspondentes. O seu programa deve ler os dois números
-como entrada e pedir novos números até que eles sejam positivos e possuam exatamente 5 algarismos. Dados os dois números de 5 algarismos cada, o seu programa deve imprimir a distância de Hamming entre eles.
+Bob e Alice estão participando de um concurso de programação em equipe. O concurso tem N problemas que deve ser resolvido em ordem. Naturalmente, existem alguns problemas que eles não podem resolver, nesse caso
+eles podem pular o problema. Também pode haver problemas que somente Bob ou Alice podem resolver.
 
-- **Entrada:** 2 números inteiros positivos e exatamente com 5 algarismos cada.
+Eles querem resolver todos os problemas possíveis trocando o mínimo de tempo possível quem está no
+computador programando a solução.
 
-- **Saída:** A distância de Hamming entre eles.
+Dado o número de problemas e os problemas que Bob e Alice são capazes de resolver, calcule o menor número de trocas
+entre o uso do computador. Qualquer um (tanto Bob como Alice) pode ser o primeiro a usar o computador.
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| 23872 33862 | Distancia de Hamming entre 23872 e 33862: 2 |
-| 40 20<br>22222 22221 | Distancia de Hamming entre 22222 e 22221: 1 |
-| -1111 11111<br>11111 55555 | Distancia de Hamming entre 11111 e 55555: 5 |
+- **Entrada:** A primeira linha contém três números inteiros N (1 <= N <= 10^9), A (1 <= A <= min (N; 5 * 10^4)) e B
+(1 <= B <= min (N; 5 10^4)). A próxima linha contém números inteiros únicos que indicam os problemas que Alice pode
+resolver. A linha a seguir contém B inteiros únicos, indicando os problemas que Bob pode resolver. O primeiro
+problema é indicado pelo número 1, o segundo pelo número 2, o N-ésimo por N e assim por diante.
 
-# 06 - Fatores Primos
 
-Desenvolva um programa que, dado umnúmero inteiro, imprima seus fatores primos com seus respectivos expoentes.
+- **Saída:** O programa deve retornar um número inteiro representando o número mínimo de trocas de uso do computador.
 
-- **Entrada:** Sua entrada deverá conter um valor inteiro n. 
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/competicao-samples.png)
 
-- **Saída:** Sua saída deverá conter todos os fatores primos de n,  e seus respectivos expoentes, não nulos. Cada linha da sua saída deve conter o fator e o seu respectivo expoente.
+# 04 - Dígitos Diferentes
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| 10 | 2 1<br>5 1 |
-| 80 | 2 4<br>5 1 |
+Os habitantes da Nlogônia são muito supersticiosos. Uma de suas crenças é que os números das casas de rua que têm um dígito repetido trazem azar para os moradores. Portanto, eles nunca viveriam em uma casa que tem um número de rua como 838 ou 1004.
 
-# 07 - Iluminação Pública
+A Rainha da Nlogônia ordenou a construção de uma nova avenida à beira-mar e quer atribuir às novas casas apenas números sem dígitos repetidos, para evitar desconforto entre os moradores. Você foi nomeado por Sua Majestade para escrever um programa que, dado dois inteiros N e M, determina o número máximo de casas que podem receber números de rua entre N e M, inclusive, que não não tem dígitos repetidos.
 
-A companhia de energia elétrica de uma cidade faz relatórios periódicos para monitorar a qualidade da iluminação pública das ruas. Mais do que registrar o total de lâmpadas queimadas de uma rua, o interesse é identificar se há lâmpadas queimadas em sequência, afetando de forma mais dramática a iluminação. Periodicamente a companhia monitora a situação das lâmpadas dos postes de cada rua, registrando uma sequencia de caracteres de tamanho igual ao número de postes da rua. A sequencia possui apenas os caracteres 'L' (indicando que a lâmpada está ok) e 'D' (indicando que ela está queimada). Seu programa deve ler os caracteres 'L' ou 'D', que representam a situação de um poste, da entrada padrão (um por vez) enquanto existirem postes para serem representados. Além disso, deve identificar as sequências de lâmpadas queimadas, indicando os tamanhos delas. Informe também o tamanho da sequencia de entrada e da
-maior sequencia de lâmpadas queimadas encontrada.
+### Entrada
+A entrada consiste em uma única linha que contém dois inteiros N e M, conforme descrito acima (1 <= N <= M <= 5000).
 
-- **Entrada:** sequencia de caracteres 'L' e 'D'.
+### Saída
+Retorne um inteiro representando o número de números de casas de rua entre N e M, inclusive, sem dígitos repetidos.
 
-- **Saída:** tamanho dos blocos de lâmpadas queimadas encontrados. Na linha seguinte, informar o tamanho da sequencia de entrada e o valor do maior bloco de lâmpadas queimadas encontrado.
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/different-digits-sample.png)
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| LDLDDDLDDLDDDDDDDLDL | 1 3 2 7 1<br>20 7 |
-| LDLDDDLDDLDDDDDDDDLDDDDLDDLLLLLDDDDDDLLL | 1 3 2 8 4 2 6<br>40 8 |
-| LDDLLLLLLLLLLDDDLLLLLLLLLLLLLLLLLLDLDLDLLLL | 2 3 1 1 1<br>43 3 |
+# 05 - Fatorial
 
-# 08 - Intercalação de Pares e Ímpares
+O fatorial de um núumero inteiro positivo N, denotado por N!, é definido como o produto dos inteiros positivos menores do que ou iguais a N. Por exemplo 4! = 4 x 3 x 2 x 1 = 24.
 
-Elabore um programa que leia do teclado n números inteiros positivos, n ≤ 50, com qualquer número de pares (p) e ímpares (i), p + i = n. Reorganize a sequência de números lidos de maneira que os números pares e ímpares sejam impressos intercaladamente, respeitando a sequência de entrada. Se sobrarem números de um dos conjuntos (pares ou ímpares), imprimí-los ao final da intercalação.
+Dado um inteiro positivo N, você deve escrever um programa para determinar o menor número k tal que N = a1! + a2! + ... + ak!, onde cada ai, para 1 <= i <= k, é um núumero inteiro positivo.
 
-- **Entrada:** n  valores inteiros positivos, n ≤ 50.
+Por exemplo, para N = 10 a resposta é 3, pois é possível escrever N como a soma de três núumeros fatoriais: 10 = 3! + 2! + 2!. Para N = 25 a resposta é 2, pois é possível escrever N como a soma de dois núumeros fatoriais: 25 = 4! + 1!.
 
-- **Saída:** os n valores pares e ímpares intercalados.
+- **Entrada:** A entrada consiste de uma única linha que contém um inteiro N (1 <= N = 100000).
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| 9<br>2 6 15 21 47 50 53 55 60 | 2 15 6 21 50 47 60 53 55 |
-| 15<br>2 6 6 21 8 25 53 55 75 8 89 23 2 45 52 | 2 21 6 25 6 53 8 55 8 75 2 89 52 23 45 |
+- **Saída:** Seu programa deve retornar um inteiro representando a menor quantidade de núumeros fatoriais cuja soma é igual ao valor de N.
 
-# 09 - Intervalos Ímpares
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/fatorial-samples.png)
 
-Considere um intervalo aberto de números inteiros, de limites _n_ e _m_. Faça um programa para apresentar, para cada número par contido no intervalo, a lista de números ímpares maiores que ele, que também estejam contidos no intervalo. Desta forma o programa deve imprimir um valor par por linha, seguido da lista de números ímpares maiores que ele e ao final, a soma desses valores. Se não há números pares no intervalo, nada deve ser impresso. E se, para um dado número par, a lista de ímpares for vazia, imprimir apenas o número par. Abaixo de todas as linhas, imprimir a soma total de
-todos os números ímpares encontrados no intervalo. O formato de impressão dos números deve considerar a existência de pelo menos 2 algarismos.
+# 07 - Jogo de Estratégia
 
-- **Entrada:** Sua entrada deverá conter dois valores _n_ e _m_ correspondentes aos extremos do
-intervalo. Considere que n e m formem um intervalo aberto, ou seja, _n_ e _m_ não precisam
-ser avaliados. Considere também que n sempre seja menor que _m_.
+Um jogo de estratégia, com J jogadores, é jogado em volta de uma mesa. O primeiro a jogar é o jogador 1, o segundo a jogar é o jogador 2 e assim por diante. Uma vez completada uma rodada, novamente o jogador 1 faz sua jogada e a ordem dos jogadores se repete novamente. A cada jogada, um jogador garante uma certa quantidade de Pontos de Vitória. A 
+pontuação de cada jogador consiste na soma dos Pontos de Vitória de cada uma das suas jogadas.
 
-- **Saída:** Uma sequencia de _p_ linhas, correspondentes aos _p_ números pares encontrados no intervalo aberto. Em cada linha, imprimir o número par seguido de uma seta, seguido da sequencia de números ímpares pertencentes ao intervalos e maiores que o número par. Ao final da linha imprimir o símbolo ':' e depois, a soma dos valores ímpares daquela linha,
-tudo separado por espaços em branco. A última linha deve conter a soma de todos os valores ímpares do intervalo.
+Dado o número de jogadores, o número de rodadas e uma lista representando os Pontos de Vitória na ordem em que foram obtidos, você deve determinar qual é o jogador vencedor. Caso mais de um jogador obtenha a pontuação máxima, o jogador com pontuação máxima que tiver jogado por último é o vencedor.
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| 2 10 | 4 --> 5 7 9 : 21<br>6 --> 7 9 : 16<br>8 --> 9 : 9<br>46 |
-| 10 22 | 12 --> 13 15 17 19 21 : 85<br>14 --> 15 17 19 21 : 72<br>16 --> 17 19 21 : 57<br>18 --> 19 21 : 40<br>20 --> 21 : 21<br>275 |
-| 10 15 | 12 --> 13 : 13<br>14 --><br>13 |
+- **Entrada:** A entrada consiste de duas linhas. A primeira linha contém dois inteiros J e R, o número de jogadores e de rodadas respectivamente (1 <= J;R <= 500). A segunda linha contém J X R inteiros, correspondentes aos Pontos de Vitória em cada uma das jogadas feitas, na ordem em que aconteceram.
 
-# 10 - Jogo de Adivinhação
+Os Pontos de Vitória obtidos em cada jogada serão sempre inteiros entre 0 e 100, inclusive.
 
-Faça um programa para simular um jogo de adivinhação para n participantes. Neste jogo, duas constantes inteiras e distintas entre 0 e 100 devem ser fixadas como coringas. Defina os coringas como constantes no seu programa. Cada participante fornece continuamente números inteiros e distintos, no mesmo intervalo, até que se acerte o valor dos dois coringas(em   qualquer   ordem)   ou   que   atinja   o   número   máximo   de   tentativas permitido. O valor máximo permitido para o número de tentativas deve ser fornecido pelo teclado. O vencedor é aquele que acertar os valores dos coringas com menor número de tentativas. Desconsidere empate. O seu programa deve imprimir o número do jogador vencedor (1, 2, ... ou n) e o seu respectivo número de tentativas, além do percentual de jogadores (valor real com 2 casas decimais) que não conseguiram adivinhar os coringas no máximo de tentativas permitido. Use o comando **do-while** no seu programa. No exemplo a seguir, os valores considerados para os coringas foram 15 e 37. A saída do seu programa deve seguir exatamente o padrão ilustrado no exemplo de saída.
+- **Saída:** Seu programa deve retornar um inteiro correspondente ao jogador vencedor.
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| Forneça o numero de participantes: 3<br>Forneça o numero maximo de tentativas: 2 | Jogador 1:<br>Forneça dois valores inteiros entre 0 e 100: 56 87<br>Forneça dois valores inteiros entre 0 e 100: 4 68<br>Jogador 2:<br>Forneça dois valores inteiros entre 0 e 100: 37 15<br>Jogador 3<br>Forneça dois valores inteiros entre 0 e 100: 5 9<br>Forneça dois valores inteiros entre 0 e 100: 15 37<br><br>Vencedor: Jogador 2 (numero de tentativas: 1)<br>Percentual de jogadores que não acertaram em nenhuma das tentativas: 0.33 |
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/jogo-estrategia-samples.png)
 
-# 11 - Máximo Divisor Comum
+# 08 - Máquina de Verificação Automatizada
 
-Obter o MDC (Máximo Divisor Comum) entre dois números inteiros.
+A Internet Computer Parts Company (ICPC) é uma loja on-line que vende peças de computadores. Pares de conectores elétricos estão entre as partes mais populares que a ICPC vende. No entanto, são também uma das peças que são devolvidas com maior frequência por clientes insatisfeitos, pois devido a erros na embalagem, conectores incompatíveis são enviados para os clientes. Um conector é composto por cinco pontos de conexão, rotulados de 1 a 5. 
 
-- **Entrada:** Dois inteiros n e m (sendo n SEMPRE maior que m).
+Cada ponto de conexão de um conector pode ser um plugue ou uma tomada. Dizemos que dois conectores são compatíveis se, para cada rótulo, um ponto de conexão é um plugue e o outro ponto de conexão é uma tomada (em outras palavras, dois conectores são compatíveis se, para cada ponto de conexão com a mesma etiqueta, um plugue e uma tomada se encaixam).
 
-- **Saída:** Como saída, seu programa deverá exibir os números informados e o mdc entre eles, separados por espaço em branco.
+A figura abaixo mostra exemplos de dois conectores compatíveis e dois conectores que não são compatíveis.
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| 25 5 | 25 5 5 |
-| 432 42 | 432 42 6 |
-| 53 7 | 53 7 1 |
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/automated-machine-problem.png)
 
-# 12 - Desvio
+ICPC está introduzindo uma Máquina de Verificação Automatizada (ACM) de última geração, com um verificador óptico, que verificará se os dois conectores empacotados para um cliente são de fato compatíveis. O hardware complexo e dispendioso do ACM está pronto, mas eles precisam de sua ajuda para concluir o software. Dadas as descrições de um par de conectores, sua tarefa é determinar se os conectores são compatíveis.
 
-Na cidade de Nlogonia, o prefeito finalmente vai cumprir sua promessa de campanha e irá repavimentar alguns trechos de ruas. Contudo, enquanto um trecho estiver sendo repavimentado, os carros não poderão usá-lo e portanto um desvio deve ser utilizado. 
+- **Entrada:**
+A primeira linha contém cinco inteiros Xi (0 ≤ Xi ≤ 1 para i = 1,2, ..., 5), representando os pontos de conexão do primeiro conector. A segunda linha contém cinco inteiros Yi (0 ≤ Yi ≤ 1 para i = 1,2, ..., 5), representando os pontos de conexão do segundo conector. Na entrada, um 0 representa uma saída e um 1 representa um plugue
 
-Cada trecho de rua conecta duas esquinas na cidade, tem comprimento positivo e pode ser percorrido em ambas as direções. 
+- **Saída:** Retorne uma String representando se os conectores são compatíveis ou não. Se forem compatíveis, retorne a letra maiúscula “Y”; caso contrário, retorne a letra maiúscula “N”.
 
-Um desvio é um caminho alternativo que pode servir como um substituto temporário para o trecho de rua em obras. Mais especificamente, se o trecho que conecta as esquinas U e V estiver interditado, o desvio deve ser uma sequência de trechos de ruas que começa em U, termina em V , e não usa o trecho que conecta U diretamente com V. O objetivo é encontrar o desvio mais curto para cada trecho, de forma a minimizar o impacto enquanto as obras estiverem sendo feitas. 
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/automated-machine-sample.png)
 
-Como Integrante do Centro de Pavimentação e Carros, você deve ajudar o prefeito a calcular qual é o comprimento do desvio mais curto, para cada trecho.
+# 09 - Ring Camarada
 
-- **Entrada:** A primeira linha contém dois inteiros, N e M (1 ≤ N ≤ 300), que representam, respectivamente, o número de esquinas e o número de trechos de ruas. Cada uma das M linhas seguintes contém três inteiros: U, V , e L (1 ≤ U ≤ N, 1 ≤ V ≤ N, U= V, 1 ≤ L ≤ 106), que representam um trecho de mão dupla de comprimento L que liga as esquinas U e V. Nenhum trecho de rua é representado mais de uma vez.
+Box é um esporte realmente violento. Para compensar, existe um código de conduta para manter a honra e o companheirismo em alto nível no ringue. Uma das regras mais conhecidas deste código de conduta é evitar bater no oponente abaixo da cintura ou acima do pescoço.
 
-- **Saída:** Imprima M linhas, onde cada linha contém um inteiro. O i-ésimo inteiro deve ser o comprimento do desvio mais curto para o i-ésimo trecho, ou-1 se não for possível fazer um desvio. A ordem dos trechos na saída deve ser a mesma ordem fornecida na entrada.
+Dadas as alturas da cintura e pescoço de um adversário, e as alturas de um conjunto de socos, calcular quantos desses golpes são justos de acordo com a regra acima.
 
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| 4 5<br>1 2 4<br>1 3 8<br>2 3 4<br>4 1 2<br>3 4 3 | 9<br>5<br>9<br>11<br>10 |
-| 2 1<br>1 2 1 | -1 |
+- **Entrada:** A primeira linha contém três inteiros W, N e P, representando respectivamente a altura da cintura
+do adversário, a altura do pescoço e o número de socos lançados (1 <= W <= N 200 e 1 <= P <= 100). A segunda linha contém P inteiros H1; H2; ... Hp (1 <= H<sub>i</sub> <= 200 para i = 1; 2;...; P) indicando as alturas dos socos. Todas as alturas são dadas em centímetros.
 
-# 13 - Altura Mínima
+- **Saída:** Retorne um inteiro representando o número de golpes que são justos, de acordo com o Código de conduta.
+
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/fellowship-ring-sample.png)
+
+# 10 - Teleférico
+
+A turma da faculdade vai fazer uma excursão na serra e todos os alunos e monitores vão tomar um teleférico para subir 
+até o pico de uma montanha. A cabine do teleférico pode levar C pessoas no máximo, contando alunos e monitores, durante uma viagem até o pico. Por questão de segurança, deve haver pelo menos um monitor dentro da cabine junto com os alunos. Por exemplo, se cabem C = 10 pessoas na cabine e a turma tem A = 20 alunos, os alunos poderiam fazer três viagens: a
+primeira com 8 alunos e um monitor; a segunda com 6 alunos e um monitor; e a terceira com 6 alunos e um monitor.
+
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/teleferico-problem.png)
+
+Dados como entrada a capacidade C da cabine e o número total A de alunos, você deve escrever um programa para calcular o número máximo de viagens do teleférico.
+
+- **Entrada:** A primeira linha da entrada contém um inteiro C, representando a capacidade da cabine (2 <= C <= 100). A segunda linha da entrada contém um inteiro A, representando o número total de alunos na turma (1 <= A <= 1000).
+
+- **Saída:** Seu programa retornar um número inteiro representando o número máximo de viagens do teleférico para levar todos os alunos até o pico da montanha.
+
+![](https://github.com/tnas/challenges-java/blob/master/wiki/images/teleferico-samples.png)
+
+# 11 - Altura Mínima
 
 Carlitos é um entusiasta de aventuras com um amor insaciável por parques de diversões. Apesar da sua paixão vibrante, Carlitos enfrenta um desafio único: a sua estatura limitada. Enquanto planeja ansiosamente sua aventura de fim de semana, ele percebe que suas limitações verticais podem atrapalhar sua experiência no parque de diversões. Não se trata apenas de escolher um parque; trata-se de encontrar um onde ele possa aproveitar a emoção dos brinquedos.
 
@@ -182,25 +169,8 @@ Sua tarefa é ajudar Carlitos a determinar o número de passeios que ele pode de
 | 1 100<br>100 | 1 |
 | 6 120<br>200 90 100 123 120 169 | 3 |
 
-# 14 - _k_ pra Mais, _k_ pra Menos
 
-A vida daquele que estuda ciência da computação nem sempre é tão fácil quanto parece. Alguns dias você pode estar implementando um algoritmo revolucionário, mas em outros você acaba relendo o mesmo livro pela décima vez. Mas a todo momento estamos buscando a mesma coisa: otimizar e automatizar tarefas. Neste caso, um professor está precisando da sua ajuda para orientar seus alunos para a próxima prova. Na opinião do professor, não é fácil decidir quanto tempo eles devem passar estudando tópicos teóricos e quanto tempo eles devem passar implementando algoritmos.
-
-Essa não é a primeira vez que o professor leciona essa matéria, então a quantidade de dados disponíveis é tão grande que ele foi capaz de criar dois polinômios para descrever o desempenho final de cada aluno. Se o aluno gastar x unidades do seu tempo estudando teoria, sua nota aumentará em t(x). Se o aluno gastar x unidades do seu tempo implementando algoritmos, sua nota aumentará em p(x). De tal modo que o aluno que gastar a mesma quantidade x de tempo em cada uma das áreas terá a nota total t(x) + p(x).
-
-Acontece que recentemente um dos estudantes vem se destacando de forma imprevisível. E ele não esconde sua técnica de ninguém: “eu estudo muito mais teoria do que prática!”. O professor em questão acha que isso é uma grande mentira e, para confirmar sua suspeita, ele decidiu estimar as notas dos alunos se eles sempre estudassem mais teoria do que prática (ou mais prática do que teoria). Você pode computar o polinômio q(x) = t(x+K)+p(x−K)? Ele será capaz de descrever a nota de todos os alunos se eles mudarem sua estratégia de estudo.
-
-- **Entrada:** A entrada consiste em três linhas. Na primeira, estão dois inteiros: N, representando o grau dos polinômios t e p (1 ≤ N ≤ 105) e K (−105 ≤ K ≤ 105). Já a segunda linha contém os N + 1 coeficientes de t e a terceira linha contém os N + 1 coeficientes de p. Os coeficientes são dados em ordem crescente de grau, com o último coeficiente da linha correspondendo ao termo de grau N, sendo todos não negativos de valor no máximo 106. 
-
-- **Saída:** Seu programa deve escrever N +1 inteiros, os coeficientes do polinômio q(x) em ordem crescente de grau, módulo 998244353.
-
-| Exemplo de entrada | Exemplo de Saída |
-| ----- | --------|
-| 1 2<br>1 2<br>0 1 | 3 3 |
-| 2 0<br>1 2 3<br>4 5 6 | 5 7 9 |
-| 2 -1<br> 3 3 3<br>1 0 0 | 4 998244350 3 |
-
-# 15 - Férias Cansativas
+# 12 - Férias Cansativas
 
 William está planejando suas próximas férias. Um tema recorrente em todas as suas férias é a necessidade de lidar com o cansaço. Alguns dias ele nem aproveita muito, pois depois de várias atividades o cansaço começa a ser maior do que ele consegue suportar.
 
