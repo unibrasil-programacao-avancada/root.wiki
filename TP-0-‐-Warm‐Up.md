@@ -87,7 +87,7 @@ Por exemplo, para N = 10 a resposta é 3, pois é possível escrever N como a so
 
 ![](https://github.com/tnas/challenges-java/blob/master/wiki/images/fatorial-samples.png)
 
-# 07 - Jogo de Estratégia
+# 06 - Jogo de Estratégia
 
 Um jogo de estratégia, com J jogadores, é jogado em volta de uma mesa. O primeiro a jogar é o jogador 1, o segundo a jogar é o jogador 2 e assim por diante. Uma vez completada uma rodada, novamente o jogador 1 faz sua jogada e a ordem dos jogadores se repete novamente. A cada jogada, um jogador garante uma certa quantidade de Pontos de Vitória. A 
 pontuação de cada jogador consiste na soma dos Pontos de Vitória de cada uma das suas jogadas.
@@ -102,7 +102,7 @@ Os Pontos de Vitória obtidos em cada jogada serão sempre inteiros entre 0 e 10
 
 ![](https://github.com/tnas/challenges-java/blob/master/wiki/images/jogo-estrategia-samples.png)
 
-# 08 - Máquina de Verificação Automatizada
+# 07 - Máquina de Verificação Automatizada
 
 A Internet Computer Parts Company (ICPC) é uma loja on-line que vende peças de computadores. Pares de conectores elétricos estão entre as partes mais populares que a ICPC vende. No entanto, são também uma das peças que são devolvidas com maior frequência por clientes insatisfeitos, pois devido a erros na embalagem, conectores incompatíveis são enviados para os clientes. Um conector é composto por cinco pontos de conexão, rotulados de 1 a 5. 
 
@@ -121,7 +121,7 @@ A primeira linha contém cinco inteiros Xi (0 ≤ Xi ≤ 1 para i = 1,2, ..., 5)
 
 ![](https://github.com/tnas/challenges-java/blob/master/wiki/images/automated-machine-sample.png)
 
-# 09 - Ring Camarada
+# 08 - Ring Camarada
 
 Box é um esporte realmente violento. Para compensar, existe um código de conduta para manter a honra e o companheirismo em alto nível no ringue. Uma das regras mais conhecidas deste código de conduta é evitar bater no oponente abaixo da cintura ou acima do pescoço.
 
@@ -134,7 +134,7 @@ do adversário, a altura do pescoço e o número de socos lançados (1 <= W <= N
 
 ![](https://github.com/tnas/challenges-java/blob/master/wiki/images/fellowship-ring-sample.png)
 
-# 10 - Teleférico
+# 09 - Teleférico
 
 A turma da faculdade vai fazer uma excursão na serra e todos os alunos e monitores vão tomar um teleférico para subir 
 até o pico de uma montanha. A cabine do teleférico pode levar C pessoas no máximo, contando alunos e monitores, durante uma viagem até o pico. Por questão de segurança, deve haver pelo menos um monitor dentro da cabine junto com os alunos. Por exemplo, se cabem C = 10 pessoas na cabine e a turma tem A = 20 alunos, os alunos poderiam fazer três viagens: a
@@ -150,7 +150,7 @@ Dados como entrada a capacidade C da cabine e o número total A de alunos, você
 
 ![](https://github.com/tnas/challenges-java/blob/master/wiki/images/teleferico-samples.png)
 
-# 11 - Altura Mínima
+# 10 - Altura Mínima
 
 Carlitos é um entusiasta de aventuras com um amor insaciável por parques de diversões. Apesar da sua paixão vibrante, Carlitos enfrenta um desafio único: a sua estatura limitada. Enquanto planeja ansiosamente sua aventura de fim de semana, ele percebe que suas limitações verticais podem atrapalhar sua experiência no parque de diversões. Não se trata apenas de escolher um parque; trata-se de encontrar um onde ele possa aproveitar a emoção dos brinquedos.
 
@@ -168,7 +168,7 @@ Sua tarefa é ajudar Carlitos a determinar o número de passeios que ele pode de
 | 6 120<br>200 90 100 123 120 169 | 3 |
 
 
-# 12 - Férias Cansativas
+# 11 - Férias Cansativas
 
 William está planejando suas próximas férias. Um tema recorrente em todas as suas férias é a necessidade de lidar com o cansaço. Alguns dias ele nem aproveita muito, pois depois de várias atividades o cansaço começa a ser maior do que ele consegue suportar.
 
