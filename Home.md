@@ -19,7 +19,7 @@
 | 18/03 | 06     |            |
 | 24/03 | 07     |            |
 | 25/03 | 08     |            |
-| 31/03 | 09     |            |
+| 31/03 | 09     | [_**Entrega TP0**_]            |
 | 01/04 | 10     |            |
 | 07/04 | 11     | Seminário de Apresentação do TP 0 |
 | 08/04 | 12     | Seminário de Apresentação do TP 0 |
