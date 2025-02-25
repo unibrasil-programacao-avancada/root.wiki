@@ -26,10 +26,25 @@ As pastas de testes estão disponíveis no diretório [warmup](https://github.co
 
 `202501PA-tecla-king` 
 
-2. Clonar o repositório da disciplina: 
+2. Clonar o repositório criado para o trabalho da equipe.
+
+**Exemplo:** Clonagem do repositório da equipe responsável pelo desafio **01 - A Tecla ENTER do Sr. King**:
+
+`git clone <URL DO REPOSITORIO>`
+
+3. Clonar o repositório da disciplina: 
 
 `git clone https://github.com/Engenharia-de-Software-UniBrasil/programacao-avancada.git` 
 
+4. No diretório onde o repositório da disciplina foi clonado, manter apenas as seguintes pastas e arquivos:
+- Pasta de testes específica do trabalho (por exemplo, `01-tecla-king` para a equipe responsávelo pelo desafio **01 - A Tecla ENTER do Sr. King**)
+- Pasta `include`
+- Pasta `solver`
+- Arquivo `warmup.c`
+- Pasta `.vscode`
+- Arquivo `warmup.cbp`
+
+**Atenção:** Todas as demais pastas e arquivos devem ser removidas do diretório `warmup` do repositório clonado.
 
 # 01 - A Tecla ENTER do Sr. King
 
