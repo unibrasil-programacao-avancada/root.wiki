@@ -13,8 +13,8 @@
 | 25/02 | 02     | [Lab] Preparação de Ambiente e Trabalho Prático 0  |
 | 03/03 | --     | _Feriado Nacional - Carnaval_ |
 | 04/03 | --     | _Feriado Nacional - Carnaval_ |
-| 10/03 | 03     |            |
-| 11/03 | 04     |            |
+| 10/03 | 03     | Ponteiros |
+| 11/03 | 04     | Alocação Dinâmica de Memória |
 | 17/03 | 05     |            |
 | 18/03 | 06     |            |
 | 24/03 | 07     |            |
