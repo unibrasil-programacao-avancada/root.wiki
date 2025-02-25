@@ -1,3 +1,20 @@
+# Equipes
+
+| Trabalho      | Time     |
+| :---        |    :----   |         
+| 01 - A Tecla ENTER do Sr. King  | Ana Sitoni, Lucas Ramalho, Diego Rosar | 
+| 02 - Aritmética com Morse | Bernardo Rodrigues, Brayan da Silva, João Wotekoski | 
+| 03 - Competição | Henrique Bicudo, João Godoy |
+| 04 - Dígitos Diferentes | Enzo Salles, Rafael Dulcio, Gustavo [de Lima|da Silva] |
+| 05 - Fatorial | Nicolas Lovato, Gustavo [de Lima|da Silva], Alessandro Sydorak |
+| 06 - Jogo de Estratégia | Otávio Mello, Henrique da Rocha, Marcos de Souza |
+| 07 - Máquina de Verificação Automatizada | Lucas da Silva, Thiago Silva, Eduardo de Oliveira | 
+| 08 - Ring Camarada | Luiz de Oliveira, Mateus Regnel |
+| 09 - Teleférico | |
+| 10 - Altura Mínima | |
+| 11 - Férias Cansativas | |
+| 12 - Torres de 2 | |
+
 # 01 - A Tecla ENTER do Sr. King
 
 O renomado autor Stephen King estava dando entrada nas notas de seus alunos de literatura em um site on-line que calcula a média geral. Quando ele terminou, ele percebeu que sua tecla ENTER estava quebrada. Então, em vez de entrar
