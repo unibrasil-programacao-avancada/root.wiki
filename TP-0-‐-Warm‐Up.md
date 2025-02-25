@@ -19,7 +19,20 @@
 
 ## Entrega: 23h59 de 31/03/25
 
-**Nota:** Nenhum _commit_ feito após o prazo limite será considerado.
+**Atenção:** Nenhum _commit_ feito após o prazo limite será considerado.
+
+## Pontuação
+
+A qualidade do código e da solução implementada serão avaliados seguindo os critérios:
+- Variáveis com nomes intuitivos [+]
+- Modularização [+]
+- Indentação [-]
+- Replicação de código [-]
+- Iterações ou fluxos desnecessários [-]
+- Casos de teste com sucesso [+]
+- Compilação sem _warnings_ [+]
+
+A nota final comporá até **4,0 pontos do bimestre**.
 
 ## Documentação
 
