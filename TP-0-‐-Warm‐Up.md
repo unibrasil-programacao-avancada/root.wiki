@@ -55,7 +55,7 @@ Itens opcionais que **podem** compor a documentação:
 1. Criar o repositório da equipe seguindo o formato abaixo. 
 As pastas de testes estão disponíveis no diretório [warmup](https://github.com/Engenharia-de-Software-UniBrasil/programacao-avancada/tree/main/warmup) 
 
-`202501PA-<NOME DA PASTA DE TESTES DO TRABALHO SEM OS DOIS DÍGITOS IDENTIFICADORES>`
+`202501-<NOME DA PASTA DE TESTES DO TRABALHO SEM OS DOIS DÍGITOS IDENTIFICADORES>`
 
 **Exemplo:** Nome do repositório da equipe responsável pelo desafio **01 - A Tecla ENTER do Sr. King**:
 
