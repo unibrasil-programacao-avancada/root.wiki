@@ -9,8 +9,8 @@
 ## Conteúdo Programático
 | Dia   | Aula   | Observação |
 | :----:| :----: | :----:     |
-| 24/02 | 01     |            |
-| 25/02 | 02     |            |
+| 24/02 | 01     | Apresentação da Disciplina  |
+| 25/02 | 02     | [Lab] Preparação de Ambiente e Trabalho Prático 0  |
 | 03/03 | --     | Feriado Nacional - Carnaval |
 | 04/03 | --     | Feriado Nacional - Carnaval |
 | 10/03 | 03     |            |
