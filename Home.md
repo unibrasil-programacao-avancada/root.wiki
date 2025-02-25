@@ -11,8 +11,8 @@
 | :----:| :----: | :----     |
 | 24/02 | 01     | Apresentação da Disciplina  |
 | 25/02 | 02     | [Lab] Preparação de Ambiente e Trabalho Prático 0  |
-| 03/03 | --     | Feriado Nacional - Carnaval |
-| 04/03 | --     | Feriado Nacional - Carnaval |
+| 03/03 | --     | _Feriado Nacional - Carnaval_ |
+| 04/03 | --     | _Feriado Nacional - Carnaval_ |
 | 10/03 | 03     |            |
 | 11/03 | 04     |            |
 | 17/03 | 05     |            |
@@ -25,7 +25,7 @@
 | 08/04 | 12     |            |
 | 14/04 | 13     |            |
 | 15/04 | 14     | **Avaliação 1º Bimestre** |
-| 21/04 | --     | Feriado Nacional - Tiradentes |
+| 21/04 | --     | _Feriado Nacional - Tiradentes_ |
 | 22/04 | 15     |            |
 | 28/04 | 16     |            |
 | 29/04 | 17     |            |
