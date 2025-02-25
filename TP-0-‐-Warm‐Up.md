@@ -21,7 +21,21 @@
 
 **Nota:** Nenhum _commit_ feito após o prazo limite será considerado.
 
+### Documentação
 
+Toda a documentação da solução implementada deverá ser feita no próprio repositório do trabalho. Podem ser utilizados tanto a `Wiki` como o arquivo `README` do repositório. Itens obrigatórios que **devem** compor a documentação:
+- Problema: Replicar a descrição do desafio a partir do repositório de disciplina. Fazer quaisquer alterações consideradas pertinentes.
+- Modelagem do problema: Detalhar variáveis, funções/procedimentos e estruturas utilizados.
+- Solução: Detalhar algoritmo e/ou estruturas utilizados. 
+- Execução: Detalhar como compilar e executar o código.
+- Desempenho: Apresentar o número de instâncias de testes com sucesso e com falha.
+
+Itens opcionais que **podem** compor a documentação:
+- Recursos auxiliares: Detalhar bibliotecas, parâmetros de compilação, etc. utilizados para auxíliar a construção da solução.
+- Referências: Artigos, livros, links, etc. utilizados em apoio ao desenvolvimento do trabalho.
+- Git: Detalhar recursos mais avançados utilizados, como verificação de _commits_, _branches_, etc.
+
+### Roteiro de Preparação
 
 1. Criar o repositório da equipe seguindo o formato abaixo. 
 As pastas de testes estão disponíveis no diretório [warmup](https://github.com/Engenharia-de-Software-UniBrasil/programacao-avancada/tree/main/warmup) 
