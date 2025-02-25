@@ -24,7 +24,7 @@
 | 07/04 | 11     |            |
 | 08/04 | 12     |            |
 | 14/04 | 13     |            |
-| 15/04 | 14     | Avaliação 1º Bimestre |
+| 15/04 | 14     | **Avaliação 1º Bimestre** |
 | 21/04 | --     | Feriado Nacional - Tiradentes |
 | 22/04 | 15     |            |
 | 28/04 | 16     |            |
