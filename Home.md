@@ -21,9 +21,9 @@
 | 25/03 | 08     |            |
 | 31/03 | 09     |            |
 | 01/04 | 10     |            |
-| 07/04 | 11     |            |
-| 08/04 | 12     |            |
-| 14/04 | 13     |            |
+| 07/04 | 11     | Seminário de Apresentação do TP 0 |
+| 08/04 | 12     | Seminário de Apresentação do TP 0 |
+| 14/04 | 13     | Seminário de Apresentação do TP 0 |
 | 15/04 | 14     | **Avaliação 1º Bimestre** |
 | 21/04 | --     | _Feriado Nacional - Tiradentes_ |
 | 22/04 | 15     |            |
