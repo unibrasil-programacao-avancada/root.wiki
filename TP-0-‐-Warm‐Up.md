@@ -21,6 +21,8 @@
 
 **Atenção:** Nenhum _commit_ feito após o prazo limite será considerado.
 
+**Apresentação:** 15 minutos para cada trabalho. Podem ser usados quaisquer recursos audiovisuais.
+
 ## Pontuação
 
 A qualidade do código e da solução implementada serão avaliados seguindo os critérios:
