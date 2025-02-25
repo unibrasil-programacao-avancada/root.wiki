@@ -15,6 +15,22 @@
 | 11 - Férias Cansativas | |
 | 12 - Torres de 2 | |
 
+# Instruções
+
+1. Criar o repositório da equipe seguindo o formato abaixo. 
+As pastas de testes estão disponíveis no diretório [warmup](https://github.com/Engenharia-de-Software-UniBrasil/programacao-avancada/tree/main/warmup) 
+
+`202501PA-<NOME DA PASTA DE TESTES DO TRABALHO SEM OS DOIS DÍGITOS IDENTIFICADORES>`
+
+**Exemplo:** Nome do repositório da equipe responsável pelo desafio **01 - A Tecla ENTER do Sr. King**:
+
+`202501PA-tecla-king` 
+
+2. Clonar o repositório da disciplina: 
+
+`git clone https://github.com/Engenharia-de-Software-UniBrasil/programacao-avancada.git` 
+
+
 # 01 - A Tecla ENTER do Sr. King
 
 O renomado autor Stephen King estava dando entrada nas notas de seus alunos de literatura em um site on-line que calcula a média geral. Quando ele terminou, ele percebeu que sua tecla ENTER estava quebrada. Então, em vez de entrar
