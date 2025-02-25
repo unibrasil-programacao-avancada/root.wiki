@@ -5,8 +5,8 @@
 | 01 - A Tecla ENTER do Sr. King  | Ana Sitoni, Lucas Ramalho, Diego Rosar | 
 | 02 - Aritmética com Morse | Bernardo Rodrigues, Brayan da Silva, João Wotekoski | 
 | 03 - Competição | Henrique Bicudo, João Godoy |
-| 04 - Dígitos Diferentes | Enzo Salles, Rafael Dulcio, Gustavo [de Lima|da Silva] |
-| 05 - Fatorial | Nicolas Lovato, Gustavo [de Lima|da Silva], Alessandro Sydorak |
+| 04 - Dígitos Diferentes | Enzo Salles, Rafael Dulcio, Gustavo [de Lima\|da Silva] |
+| 05 - Fatorial | Nicolas Lovato, Gustavo [de Lima\|da Silva], Alessandro Sydorak |
 | 06 - Jogo de Estratégia | Otávio Mello, Henrique da Rocha, Marcos de Souza |
 | 07 - Máquina de Verificação Automatizada | Lucas da Silva, Thiago Silva, Eduardo de Oliveira | 
 | 08 - Ring Camarada | Luiz de Oliveira, Mateus Regnel |
