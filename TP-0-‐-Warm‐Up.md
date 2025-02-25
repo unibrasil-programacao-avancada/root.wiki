@@ -17,6 +17,12 @@
 
 # Instruções
 
+### Entrega: 23h59 de 31/03/25
+
+**Nota:** Nenhum _commit_ feito após o prazo limite será considerado.
+
+
+
 1. Criar o repositório da equipe seguindo o formato abaixo. 
 As pastas de testes estão disponíveis no diretório [warmup](https://github.com/Engenharia-de-Software-UniBrasil/programacao-avancada/tree/main/warmup) 
 
