@@ -17,11 +17,11 @@
 
 # Instruções
 
-### Entrega: 23h59 de 31/03/25
+## Entrega: 23h59 de 31/03/25
 
 **Nota:** Nenhum _commit_ feito após o prazo limite será considerado.
 
-### Documentação
+## Documentação
 
 Toda a documentação da solução implementada deverá ser feita no próprio repositório do trabalho. Podem ser utilizados tanto a `Wiki` como o arquivo `README` do repositório. Itens obrigatórios que **devem** compor a documentação:
 - Problema: Replicar a descrição do desafio a partir do repositório de disciplina. Fazer quaisquer alterações consideradas pertinentes.
@@ -35,7 +35,7 @@ Itens opcionais que **podem** compor a documentação:
 - Referências: Artigos, livros, links, etc. utilizados em apoio ao desenvolvimento do trabalho.
 - Git: Detalhar recursos mais avançados utilizados, como verificação de _commits_, _branches_, etc.
 
-### Roteiro de Preparação
+## Roteiro de Preparação
 
 1. Criar o repositório da equipe seguindo o formato abaixo. 
 As pastas de testes estão disponíveis no diretório [warmup](https://github.com/Engenharia-de-Software-UniBrasil/programacao-avancada/tree/main/warmup) 
