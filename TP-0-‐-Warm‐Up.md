@@ -37,7 +37,8 @@ As pastas de testes estão disponíveis no diretório [warmup](https://github.co
 `git clone https://github.com/Engenharia-de-Software-UniBrasil/programacao-avancada.git` 
 
 4. No diretório onde o repositório da disciplina foi clonado, manter apenas as seguintes pastas e arquivos:
-- Pasta de testes específica do trabalho (por exemplo, `01-tecla-king` para a equipe responsávelo pelo desafio **01 - A Tecla ENTER do Sr. King**)
+- Pasta de testes específica do trabalho 
+    - Exemplo: `01-tecla-king` para a equipe responsávelo pelo desafio **01 - A Tecla ENTER do Sr. King**
 - Pasta `include`
 - Pasta `solver`
 - Arquivo `warmup.c`
@@ -45,6 +46,14 @@ As pastas de testes estão disponíveis no diretório [warmup](https://github.co
 - Arquivo `warmup.cbp`
 
 **Atenção:** Todas as demais pastas e arquivos devem ser removidas do diretório `warmup` do repositório clonado.
+
+5. Copiar a pasta `warmup` do repositório da disciplina para a pasta do repositório do trabalho da equipe
+ 
+6. Enviar o conteúdo do repositório local do trabalho da equipe para o repositório remoto.
+- `cd <REPOSITÓRIO LOCAL DO TRABALHO>`
+- `git add . `
+- `git commit -m "Primeiro commit"`
+- `git push`
 
 # 01 - A Tecla ENTER do Sr. King
 
