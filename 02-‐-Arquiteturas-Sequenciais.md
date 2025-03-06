@@ -4,7 +4,7 @@
 
 [[images/programacao-sequencial.png]]
 
-# Arquitetura de von Neumann
+# Arquitetura [de von Neumann](https://doi.org/10.1590/S0103-40141996000100017)
 
 - **Memória Principal** (*Main memory*): Consiste em uma coleção de localizações, cada uma capaz de armazenar <ins>instruções e dados</ins>. Cada localização consiste em um endereço, que é usado para acessar a <ins>localização e o conteúdo da localização</ins> — as instruções ou dados armazenados na localização.
 
