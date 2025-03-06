@@ -10,6 +10,12 @@
 
 [[images/super-mario.png]]
 
+***
+
 - **Previsão do Tempo**
 
-<img src="https://github.com/unibrasil-programacao-avancada/programacao-avancada/wiki/images/weather-prediction.png" width="800">
+[[images/weather-prediction.png]]
+
+## Evolução do Intel Xeon
+
+[[images/intel-xeon.png]]
