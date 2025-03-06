@@ -26,7 +26,7 @@
 | 04/03 | --     | _Feriado Nacional - Carnaval_ |
 | 10/03 | 03     | Introdução à Programação Avançada |
 | 11/03 | 04     | Arquiteturas Sequenciais |
-| 17/03 | 05     |            |
+| 17/03 | 05     | Arquiteturas Paralelas |
 | 18/03 | 06     |            |
 | 24/03 | 07     |            |
 | 25/03 | 08     |            |
