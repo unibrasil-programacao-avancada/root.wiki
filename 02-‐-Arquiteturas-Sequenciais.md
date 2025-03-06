@@ -32,10 +32,12 @@
 
 - **Escrita na Memória** (*store/write*): Dados são transferidos da CPU para a memória.
 
-- **Gargalo de von Neumann:** A separação da memória e da CPU é frequentemente chamada de gargalo de von Neumann, já que a interconexão determina a taxa na qual instruções e dados podem ser acessados. 
+## Gargalo de von Neumann
+
+- A separação da memória e da CPU é frequentemente chamada de **gargalo de von Neumann**, já que a interconexão determina a taxa na qual instruções e dados podem ser acessados. 
 
     - A quantidade potencialmente vasta de dados e instruções necessárias para executar um programa é efetivamente isolada da CPU. 
 
-    - Em 2010, as CPUs eram capazes de executar instruções mais de cem vezes mais rápido do que podiam buscar itens da memória principal.
+    - Em 2010, as CPUs eram capazes de executar instruções mais de <ins>cem vezes mais rápido</ins> do que podiam buscar itens da memória principal.
 
-
+[[images/gargalo-von-neumann.png]]
