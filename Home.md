@@ -6,8 +6,13 @@
 - **Sala:** 131 / **Laboratório:** 3
 - [Calendário Acadêmico](https://www.unibrasil.com.br/wp-content/uploads/2024/12/Calendario-GRADUACAO-PRESENCIAL-2025-UNIBRASIL.pdf)
 
+# Livro-Texto
+- [An Introduction to Parallel Programming](https://www.amazon.com/Introduction-Parallel-Programming-Peter-Pacheco/dp/0123742609)
+    - Peter Pacheco. Elsevier (2011)
+
 # Referências
-- [SCHILDT, HERBERT. C Completo e Total](https://www.inf.ufpr.br/lesoliveira/download/c-completo-total.pdf)
+- [C Completo e Total](https://www.inf.ufpr.br/lesoliveira/download/c-completo-total.pdf)
+    - Herbert Schildt.
 
 # Conteúdo Programático
 | Dia   | Aula   | Tópicos |
