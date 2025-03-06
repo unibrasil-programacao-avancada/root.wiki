@@ -32,7 +32,7 @@
 
 - **Escrita na Memória** (*store/write*): Dados são transferidos da CPU para a memória.
 
-## Gargalo de von Neumann
+# Gargalo de von Neumann
 
 - A separação da memória e da CPU é frequentemente chamada de **gargalo de von Neumann**, já que a interconexão determina a taxa na qual instruções e dados podem ser acessados. 
 
