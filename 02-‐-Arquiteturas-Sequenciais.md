@@ -70,4 +70,4 @@
 
     - **Memória virtual** 
 
-    - *Paralelismo de baixo nível* (nas próximas aulas).
+    - <ins>Paralelismo de baixo nível</ins> (nas próximas aulas).
