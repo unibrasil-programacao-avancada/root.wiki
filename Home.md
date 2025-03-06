@@ -13,6 +13,8 @@
 # Referências
 - [C Completo e Total](https://www.inf.ufpr.br/lesoliveira/download/c-completo-total.pdf)
     - Herbert Schildt.
+- Notas de Aula (Programação Paralela)
+    - Prof. Dr. Marco Zanata. UFPR.
 
 # Conteúdo Programático
 | Dia   | Aula   | Tópicos |
