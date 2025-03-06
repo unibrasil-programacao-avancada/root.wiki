@@ -33,3 +33,23 @@
     - Ultrapassar limitações de memória quando a memória disponível em um único computador é insuficiente para a resolução do problema.
   
     - Ultrapassar os limites físicos que, atualmente, começam a restringir a possibilidade de construção de computadores sequenciais cada vez mais rápidos.  
+
+# Paralelismo no Mundo Real
+
+## Como Fazer?
+
+- Você pode enviar emails/mensagens aos amigos e pedir ajuda
+
+    - Mais amigos, mais tempo para para eles chegarem / se acomodarem
+
+- Você pode criar uma lista de tarefas (pool)
+
+    - Tarefas curtas ou longas?
+
+- Quando um amigo ficar à toa, pegue uma nova tarefa da lista
+
+    - Muitos amigos olhando e riscando a lista?
+
+- Você pode ajudar na tarefa ou então ficar apenas gerenciando
+
+    - Precisa gerenciar algo mais?
