@@ -57,3 +57,5 @@
 - Máquinas SIMD e MISD não serão consideradas neste curso.
 
 - Máquinas **MIMD - Multiple Instruction Stream, Multiple Data Stream** serão consideradas nas próximas seções.
+
+# Modificações do Modelo von Neumann
