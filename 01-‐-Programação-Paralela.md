@@ -6,16 +6,30 @@
 
 ## Requisitos Sempre Mudando
 
-- **Processamento de Imagens**
-
 [[images/super-mario.png]]
 
 ***
 
-- **Previsão do Tempo**
+### Onde comprar um processador single-core?
 
 [[images/weather-prediction.png]]
 
 ## Evolução do Intel Xeon
 
 [[images/intel-xeon.png]]
+
+# Por que estudar?
+
+- Dois dos principais motivos para utilizar programação paralela são:
+
+    - **Reduzir o tempo** necessário para solucionar um problema.
+
+    - **Resolver problemas mais complexos** e de maior dimensão.
+
+- Outros motivos são:
+
+    - Utilizar recursos computacionais subaproveitados.  
+
+    - Ultrapassar limitações de memória quando a memória disponível em um único computador é insuficiente para a resolução do problema.
+  
+    - Ultrapassar os limites físicos que, atualmente, começam a restringir a possibilidade de construção de computadores sequenciais cada vez mais rápidos.  
