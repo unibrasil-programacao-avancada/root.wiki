@@ -56,4 +56,4 @@
 
 - Máquinas SIMD e MISD não serão consideradas neste curso.
 
-- Máquinas MIMD serão consideradas nas próximas seções.
+- Máquinas **MIMD - Multiple Instruction Stream, Multiple Data Stream** serão consideradas nas próximas seções.
