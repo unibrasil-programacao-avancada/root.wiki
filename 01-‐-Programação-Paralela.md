@@ -10,7 +10,7 @@
 
 ***
 
-#### Onde comprar um processador single-core?
+- **ONDE COMPRAR UM PROCESSADOR SINGLE-CORE?**
 
 [[images/weather-prediction.png]]
 
