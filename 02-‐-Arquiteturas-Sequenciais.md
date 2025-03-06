@@ -59,3 +59,15 @@
 [[images/gargalo-von-neumann.png]]
 
 # Modificações do Modelo von Neumann
+
+- Desde que os primeiros computadores digitais eletrônicos foram desenvolvidos na década de 1940, cientistas da computação e engenheiros da computação fizeram muitas melhorias na arquitetura básica de von Neumann. 
+
+- Muitas visam reduzir o problema do gargalo de von Neumann, mas muitas também visam simplesmente tornar CPUs mais rápidas. 
+
+- Veremos três dessas melhorias: 
+
+    - Cache 
+
+    - Memória virtual 
+
+    - Paralelismo de baixo nível.
