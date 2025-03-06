@@ -10,7 +10,7 @@
 - [SCHILDT, HERBERT. C Completo e Total](https://www.inf.ufpr.br/lesoliveira/download/c-completo-total.pdf)
 
 # Conteúdo Programático
-| Dia   | Aula   | Observação |
+| Dia   | Aula   | Tópicos |
 | :----:| :----: | :----     |
 | 24/02 | 01     | Apresentação da Disciplina  |
 | 25/02 | 02     | [Lab] Preparação de Ambiente e Trabalho Prático 0  |
