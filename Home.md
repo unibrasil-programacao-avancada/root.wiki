@@ -3,7 +3,7 @@
 | :------: | :------: | :-----: | :---: | :---: |
 | 2025      | 1       | 5        | 5ESAN | SEG (20h50 - 22h30) / TER (19h - 20h40) |
 
-- **Ensalamento:** Bloco 5 - 2º Andar - Sala 131 / 
+- **Ensalamento:** Bloco 5 - 2º Andar - Sala 131
     - **Laboratório 3:** Bloco 2 - 4º Andar
 - [Calendário Acadêmico](https://www.unibrasil.com.br/wp-content/uploads/2024/12/Calendario-GRADUACAO-PRESENCIAL-2025-UNIBRASIL.pdf)
 
