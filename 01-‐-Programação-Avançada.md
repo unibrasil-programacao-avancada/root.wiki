@@ -53,3 +53,23 @@
 - Você pode ajudar na tarefa ou então ficar apenas gerenciando
 
     - Precisa gerenciar algo mais?
+
+## O que é necessário?
+
+- Definir ...
+
+    - O que é uma tarefa
+
+    - Atividades por tarefa (granularidade)
+
+    - Protocolo de trabalho (divisão de tarefas)
+
+    - Como retirar uma tarefa da lista
+
+    - Onde colocar o resultado final
+
+    - Como reportar eventualidades
+
+    - Existe ordenação/sincronia entre as tarefas?
+
+    - Existe dependência/conflito de recursos?
