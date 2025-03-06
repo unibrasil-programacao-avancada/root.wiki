@@ -1,4 +1,4 @@
-# Por que estudar?
+# Por que estudar Programação Avançada?
 
 - Os programas já não são rápidos suficientes?
 
