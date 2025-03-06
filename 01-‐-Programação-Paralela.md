@@ -18,7 +18,7 @@
 
 [[images/intel-xeon.png]]
 
-# Por que estudar?
+# Por que Programação Paralela?
 
 - Dois dos principais motivos para utilizar programação paralela são:
 
