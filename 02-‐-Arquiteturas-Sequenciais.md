@@ -32,16 +32,6 @@
 
 - **Escrita na Memória** (*store/write*): Dados são transferidos da CPU para a memória.
 
-# Gargalo de von Neumann
-
-- A separação da memória e da CPU é frequentemente chamada de **gargalo de von Neumann**, já que a interconexão determina a taxa na qual instruções e dados podem ser acessados. 
-
-    - A quantidade potencialmente vasta de dados e instruções necessárias para executar um programa é efetivamente isolada da CPU. 
-
-    - Em 2010, as CPUs eram capazes de executar instruções mais de <ins>cem vezes mais rápido</ins> do que podiam buscar itens da memória principal.
-
-[[images/gargalo-von-neumann.png]]
-
 # Taxonomia de Flynn
 
 - Na computação paralela, a **taxonomia de Flynn** é frequentemente usada para classificar arquiteturas de computadores. Ela classifica um sistema de acordo com o número de **fluxos de instruções** e o número de **fluxos de dados** que ele pode gerenciar simultaneamente.
@@ -57,5 +47,15 @@
 - Máquinas SIMD e MISD não serão consideradas neste curso.
 
 - Máquinas **MIMD - Multiple Instruction Stream, Multiple Data Stream** serão consideradas nas próximas seções.
+
+# Gargalo de von Neumann
+
+- A separação da memória e da CPU é frequentemente chamada de **gargalo de von Neumann**, já que a interconexão determina a taxa na qual instruções e dados podem ser acessados. 
+
+    - A quantidade potencialmente vasta de dados e instruções necessárias para executar um programa é efetivamente isolada da CPU. 
+
+    - Em 2010, as CPUs eram capazes de executar instruções mais de <ins>cem vezes mais rápido</ins> do que podiam buscar itens da memória principal.
+
+[[images/gargalo-von-neumann.png]]
 
 # Modificações do Modelo von Neumann
