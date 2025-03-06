@@ -73,3 +73,39 @@
     - Existe ordenação/sincronia entre as tarefas?
 
     - Existe dependência/conflito de recursos?
+
+# Como Expressar Paralelismo?
+
+## Inventar uma Nova Linguagem
+
+- Não faremos isso neste curso!
+
+- É legar, mas vale a dor?
+
+    - Quem usará?
+
+    - Quem vai migrar os códigos legados?
+
+## Adaptar Linguagens Existentes
+
+- 5 Maneiras
+
+    - Criar um **hardware** para extrair paralelismo
+
+    - Deixar o **compilador** fazer o trabalho sujo
+
+        - Paralelização automática
+
+        - Criar anotações no código sequencial
+
+    - Usar os recursos do **sistema operacional**
+
+        - Com memória compartilhada - threads
+
+        - Com memória distribuída - SPMD (*Single Program Multiple Data*)
+
+    - Usar a **estrutura de dados** para definir o paralelismo
+
+    - Criar uma **abstração de alto nível** - Objetos, funções aplicáveis, etc.
+
+        - Exemplo: [Streams Paralelas](https://www.oracle.com/br/technical-resources/articles/java/working-with-parallel-streams1.html) em Java
