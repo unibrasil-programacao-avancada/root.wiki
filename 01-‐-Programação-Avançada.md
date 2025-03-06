@@ -86,26 +86,67 @@
 
     - Quem vai migrar os códigos legados?
 
-## Adaptar Linguagens Existentes
+## Criar um Hardware 
 
-- 5 Maneiras
+- Criar um **hardware** para extrair paralelismo
 
-    - Criar um **hardware** para extrair paralelismo
+    - O paralelismo já é extraído das instruções (*Instruction Level Paralellismo*)
 
-    - Deixar o **compilador** fazer o trabalho sujo
+    - ILP impacta diretamente na complexidade do hardware
 
-        - Paralelização automática
+    - ILP possui um limite devido as dependências de dados
 
-        - Criar anotações no código sequencial
+    - Criação automática de threads é uma ideia divertida ...
 
-    - Usar os recursos do **sistema operacional**
+        - ... Mas quem sabe fazer isso? (de forma eficiente?)
 
-        - Com memória compartilhada - threads
+- **Solução:** Vamos prover ao processador as diversas threads e deixá-lo se preocupar em extrair o máximo de desempenho dentro das threads (paralelismo de instruções).
 
-        - Com memória distribuída - SPMD (*Single Program Multiple Data*)
+## Usar o Compilador
 
-    - Usar a **estrutura de dados** para definir o paralelismo
+- Deixar o **compilador** fazer o trabalho sujo
 
-    - Criar uma **abstração de alto nível** - Objetos, funções aplicáveis, etc.
+    - Paralelização automática
 
-        - Exemplo: [Streams Paralelas](https://www.oracle.com/br/technical-resources/articles/java/working-with-parallel-streams1.html) em Java
+    - Realmente é difícil de ser implementada (com bom desempenho) 
+     
+- **Solução:** Vamos anotar o código sequencial para ajudar o compilador a extrair o paralelismo
+
+    - [OpenMP](https://www.openmp.org/)
+
+    - [Cilk](https://cilk.mit.edu/programming/)
+
+    - [CUDA](https://developer.nvidia.com/cuda-zone)
+
+    - [Charm](https://charmplusplus.org/)
+
+- **Limitação:** Funciona apenas para memória compartilhada
+
+
+## Estender Linguagens Sequenciais
+
+- Biblioteca de Threads
+
+    - Define, cria e sincroniza threads.
+
+    - Exemplo: pthreads
+
+- Biblioteca de Passagem de Mensagem (SPMD)
+
+    - Fork de processos, abertura de sockets.
+
+    - Provê certa qualidade de garantia de serviço ...
+
+    - Exemplo: *Message Passing Interface* (MPI)
+
+## Paralelismo de Dados
+
+- 
+
+## Outras Maneiras
+
+- Usar a **estrutura de dados** para definir o paralelismo
+
+- Criar uma **abstração de alto nível** - Objetos, funções aplicáveis, etc.
+
+    - Exemplo: [Streams Paralelas](https://www.oracle.com/br/technical-resources/articles/java/working-with-parallel-streams1.html) em Java
