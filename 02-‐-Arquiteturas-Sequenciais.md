@@ -19,3 +19,23 @@
     - **Contador de Programa** (*Program Counter*): Registrador especial pertencente à <ins>Unidade de Controle</ins> responsável por armazenar o endereço da próxima instrução a ser executada.
 
 [[images/von-neumann.png]]
+
+# Execução Sequencial
+
+- Instruções e dados são transferidos entre a CPU e a memória por meio de uma **interconexão** ou **barramento**.
+
+    - Consiste em uma coleção de fios paralelos e algum hardware controlando o acesso aos fios. 
+
+- Uma máquina de von Neumann executa <ins>uma única instrução por vez</ins>, e cada instrução opera em apenas <ins>alguns blocos de dados</ins>.
+
+- **Leitura da Memória** (*fetch/read*): Dados ou instruções são transferidos da memória para a CPU.
+
+- **Escrita na Memória** (*store/write*): Dados são transferidos da CPU para a memória.
+
+- **Gargalo de von Neumann:** A separação da memória e da CPU é frequentemente chamada de gargalo de von Neumann, já que a interconexão determina a taxa na qual instruções e dados podem ser acessados. 
+
+    - A quantidade potencialmente vasta de dados e instruções necessárias para executar um programa é efetivamente isolada da CPU. 
+
+    - Em 2010, as CPUs eram capazes de executar instruções mais de cem vezes mais rápido do que podiam buscar itens da memória principal.
+
+
