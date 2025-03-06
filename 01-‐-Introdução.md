@@ -4,6 +4,8 @@
 
 - As máquinas não são rápidas suficientes?
 
+*** 
+
 ## Requisitos Sempre Mudando
 
 [[images/super-mario.png]]
