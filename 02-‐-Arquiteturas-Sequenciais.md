@@ -26,7 +26,7 @@
 
     - Consiste em uma coleção de fios paralelos e algum hardware controlando o acesso aos fios. 
 
-- Uma máquina de von Neumann executa <ins>uma única instrução por vez</ins>, e cada instrução opera em apenas <ins>alguns blocos de dados</ins>.
+- Uma máquina de von Neumann executa <ins>uma única instrução por vez</ins>, e cada instrução opera em apenas <ins>um bloco (algumas peças) de dados</ins>.
 
 - **Leitura da Memória** (*fetch/read*): Dados ou instruções são transferidos da memória para a CPU.
 
@@ -41,3 +41,14 @@
     - Em 2010, as CPUs eram capazes de executar instruções mais de <ins>cem vezes mais rápido</ins> do que podiam buscar itens da memória principal.
 
 [[images/gargalo-von-neumann.png]]
+
+# Taxonomia de Flynn
+
+- Na computação paralela, a **taxonomia de Flynn** é frequentemente usada para classificar arquiteturas de computadores. Ela classifica um sistema de acordo com o número de **fluxos de instruções** e o número de **fluxos de dados** que ele pode gerenciar simultaneamente.
+
+- Um sistema von Neumann clássico é, portanto, um fluxo de instruções único, fluxo de dados único ou sistema 
+
+    - **SISD - Single Instruction Stream, Single Data Stream**
+
+    - Executa uma única instrução por vez e pode buscar ou armazenar um item de dados por vez.
+
