@@ -8,6 +8,4 @@
 
 [[images/super-mario.png]]
 
-[[images/weather-forecast.jpg]]
-
-<img src="https://github.com/unibrasil-programacao-avancada/programacao-avancada/wiki/images/weather-forecast.jpg" width="700">
+<img src="https://github.com/unibrasil-programacao-avancada/programacao-avancada/wiki/images/weather-prediction.png" width="800">
