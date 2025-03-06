@@ -141,12 +141,14 @@
 
 ## Paralelismo de Dados
 
-- 
+- Quebrar manualmente os dados em diversos segmentos
 
-## Outras Maneiras
+- Definir estruturas de dados (vetores, árvores, etc.)
 
-- Usar a **estrutura de dados** para definir o paralelismo
+- Decidir qual CPU irá guardar cada parte da estrutura
 
-- Criar uma **abstração de alto nível** - Objetos, funções aplicáveis, etc.
+- Executar a computação em “paralelo” sob cada fatia distribuída
 
-    - Exemplo: [Streams Paralelas](https://www.oracle.com/br/technical-resources/articles/java/working-with-parallel-streams1.html) em Java
+- Recombinar as respostas
+
+- **Limitação:** Problemas que tenham comunicações 
