@@ -71,3 +71,7 @@
     - **Memória virtual** 
 
     - <ins>Paralelismo de baixo nível</ins> (nas próximas aulas).
+
+## Cache
+
+## Memória Virtual
