@@ -53,3 +53,7 @@
     - Executa uma única instrução por vez e pode buscar ou armazenar um item de dados por vez.
 
 [[images/taxonomia-flynn.png]]
+
+- Máquinas SIMD e MISD não serão consideradas neste curso.
+
+- Máquinas MIMD serão consideradas nas próximas seções.
