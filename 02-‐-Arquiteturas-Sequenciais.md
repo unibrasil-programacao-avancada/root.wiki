@@ -52,3 +52,4 @@
 
     - Executa uma única instrução por vez e pode buscar ou armazenar um item de dados por vez.
 
+[[images/taxonomia-flynn.png]]
