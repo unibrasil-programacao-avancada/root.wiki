@@ -46,7 +46,7 @@
 
 - Máquinas SIMD e MISD não serão consideradas neste curso.
 
-- Máquinas **MIMD - Multiple Instruction Stream, Multiple Data Stream** serão consideradas nas próximas seções.
+- Máquinas **MIMD - Multiple Instruction Stream, Multiple Data Stream** serão consideradas nas próximas aulas.
 
 # Gargalo de von Neumann
 
@@ -70,4 +70,4 @@
 
     - Memória virtual 
 
-    - Paralelismo de baixo nível.
+    - Paralelismo de baixo nível (nas próximas aulas).
