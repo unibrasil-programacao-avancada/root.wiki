@@ -59,7 +59,7 @@ As pastas de testes estão disponíveis no diretório [warmup](https://github.co
 
 **Exemplo:** Nome do repositório da equipe responsável pelo desafio **01 - A Tecla ENTER do Sr. King**:
 
-`202501PA-tecla-king` 
+`202501-tecla-king` 
 
 2. Clonar o repositório criado para o trabalho da equipe.
 
