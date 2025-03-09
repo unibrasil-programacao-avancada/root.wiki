@@ -74,4 +74,4 @@
 
 ## [Cache](https://github.com/unibrasil-programacao-avancada/root/wiki/files/memorias_cache.pdf)
 
-## Memória Virtual
+## [Memória Virtual](https://www.youtube.com/watch?v=WWRSxe0Ta_c)
