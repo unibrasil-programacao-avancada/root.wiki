@@ -66,10 +66,12 @@
 
 - Veremos três dessas melhorias: 
 
-    - [Cache](https://github.com/unibrasil-programacao-avancada/root/wiki/files/memorias_cache.pdf) 
+    - **Cache**
 
     - **Memória virtual** 
 
     - <ins>Paralelismo de baixo nível</ins> (nas próximas aulas).
+
+## [Cache](https://github.com/unibrasil-programacao-avancada/root/wiki/files/memorias_cache.pdf)
 
 ## Memória Virtual
