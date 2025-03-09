@@ -66,7 +66,7 @@
 
 - Veremos três dessas melhorias: 
 
-    - [Cache](files/memorias_cache.pdf) 
+    - [Cache](https://github.com/unibrasil-programacao-avancada/root/wiki/files/memorias_cache.pdf) 
 
     - **Memória virtual** 
 
