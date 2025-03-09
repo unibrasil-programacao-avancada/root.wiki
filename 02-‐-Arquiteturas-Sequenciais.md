@@ -66,12 +66,10 @@
 
 - Veremos três dessas melhorias: 
 
-    - **Cache** 
+    - [Cache](files/memorias_cache.pdf) 
 
     - **Memória virtual** 
 
     - <ins>Paralelismo de baixo nível</ins> (nas próximas aulas).
-
-## Cache
 
 ## Memória Virtual
