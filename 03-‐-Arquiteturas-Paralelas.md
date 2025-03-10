@@ -82,6 +82,26 @@ quando um thread é bloqueada, outra thread pode ser executado.
 
     - Normalmente, os núcleos têm **caches privados de nível 1**, enquanto outros caches podem ou não ser compartilhados entre os núcleos.
 
+### Multicore UMA
+
+[[images/uma-multicore-system.png]]
+
+- Sistemas de Acesso Uniforme à Memória - **Uniform Memory Access**.
+
+- Em sistemas de memória compartilhada com múltiplos processadores multicore, a interconexão pode conectar todos os processadores diretamente à memória principal.
+
+- Neste tipo de sistema, o tempo para acessar todas as posições de memória será o mesmo para todos os núcleos.
+
+### Multicore NUMA
+
+[[images/numa-multicore-system.png]]
+
+- Sistemas de Acesso Não-Uniforme à Memória - **Nonuniform Memory Access**.
+
+- Cada processador pode ter uma **conexão direta com um bloco de memória principal**, e os processadores podem acessar os blocos de memória principal uns dos outros por meio de hardware especial integrado aos processadores.
+
+- Neste tipo de sistema, uma posição de memória ao qual um núcleo está diretamente conectado pode ser acessado mais rapidamente do que um local de memória que deve ser acessado por meio de outro chip.
+
 ## Memória Distribuída
 
 [[images/distributed-memory-system.png]]
