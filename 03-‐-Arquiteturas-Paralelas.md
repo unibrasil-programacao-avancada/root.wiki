@@ -72,18 +72,24 @@ quando um thread é bloqueada, outra thread pode ser executado.
 
 [[images/shared-memory-system.png]]
 
-- Em um sistema de memória compartilhada uma coleção de **processadores autônomos** é conectada a um sistema de memória por meio de uma rede de nterconexão, e cada processador pode acessar cada posição de memória. 
+- Em um sistema de memória compartilhada uma coleção de **processadores autônomos** é conectada a um sistema de memória por meio de uma rede de interconexão, e cada processador pode acessar cada posição de memória. 
 
-- Em um sistema de memória compartilhada, os processadores geralmente se comunicam implicitamente acessando estruturas de dados compartilhadas.
+- Em um sistema de memória compartilhada, os processadores geralmente se **comunicam implicitamente acessando estruturas de dados compartilhadas**.
+
+- Os sistemas de memória compartilhada mais amplamente disponíveis usam um ou mais **processadores multicore**.
+
+    - Um processador multicore tem **várias CPUs ou núcleos em um único chip**. 
+
+    - Normalmente, os núcleos têm **caches privados de nível 1**, enquanto outros caches podem ou não ser compartilhados entre os núcleos.
 
 ## Memória Distribuída
 
 [[images/distributed-memory-system.png]]
 
-- Em um sistema de memória distribuída, cada processador é pareado com sua própria memória privada, e os pares processador-memória se comunicam por
+- Em um sistema de memória distribuída, cada processador é pareado com sua **própria memória privada**, e os pares processador-memória se comunicam por
 uma rede de interconexão. 
 
-- Em sistemas de memória distribuída, os processadores geralmente se comunicam explicitamente enviando mensagens ou usando funções especiais que
+- Em sistemas de memória distribuída, os processadores geralmente se **comunicam explicitamente enviando mensagens** ou usando funções especiais que
 fornecem acesso à memória de outro processador.
 
 # [Hardware Paralelo](https://github.com/unibrasil-programacao-avancada/root/wiki/files/arquiteturas_paralelas.pdf)
