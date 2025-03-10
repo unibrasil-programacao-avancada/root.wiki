@@ -10,8 +10,6 @@
 
 [[images/estrutura-processo.png]]
 
-***
-
 - Quando um usuário executa um programa, o sistema operacional cria um processo — **uma instância de um programa** que está sendo executado. 
 
 - Um processo é composto de: 
@@ -32,3 +30,26 @@
 software o processo pode acessar. 
 
     - Informações sobre o estado do processo, como se o processo está pronto para executar ou está aguardando algum recurso, o conteúdo dos registradores e informações sobre a memória do processo.
+
+# Threads
+
+[[images/process-threads.png]]
+
+- **Threading** fornece um mecanismo para programadores dividirem seus programas em tarefas mais ou menos independentes com a propriedade de que
+quando um thread é bloqueada, outra thread pode ser executado. 
+
+- Na maioria dos sistemas é possível alternar entre threads muito mais rápido do que é possível alternar entre processos. 
+
+    - Isso ocorre porque threads são "mais leves" do que processos.
+
+- Threads são contidas em processos, então elas podem usar o mesmo executável, e elas geralmente compartilham a mesma memória e os mesmos dispositivos de E/S. 
+
+    - Na verdade, duas threads pertencentes a um processo podem compartilhar a maioria dos recursos do processo. 
+
+    - As duas exceções mais importantes são que elas precisarão de um registro de seus próprios contadores de programa e precisarão de suas próprias pilhas de chamadas para que possam executar independentemente uma da outra.
+
+- Se um processo é a **thread mestre** de execução e as threads são iniciadas e interrompidas pelo processo, então podemos imaginar o processo e suas threads subsidiárias como linhas:
+
+    - Quando uma thread é iniciada, ela bifurca o processo (**fork**); 
+
+    - Quando uma thread termina, ele se junta ao processo (**join**).
