@@ -1,0 +1,1 @@
+# [Slides](https://github.com/unibrasil-programacao-avancada/root/wiki/files/pthreads.pdf)
