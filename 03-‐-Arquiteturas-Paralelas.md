@@ -6,7 +6,7 @@
 
 [[images/programacao-paralela.png]]
 
-# Estrutura de Processos
+# Processos
 
 [[images/estrutura-processo.png]]
 
