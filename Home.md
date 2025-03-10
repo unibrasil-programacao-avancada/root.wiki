@@ -37,13 +37,13 @@
 | 14/04 | 13     | Seminário de Apresentação do TP 0 |
 | 15/04 | 14     | **Avaliação 1º Bimestre** |
 | 21/04 | --     | _Feriado Nacional - Tiradentes_ |
-| 22/04 | 15     |            |
-| 28/04 | 16     |            |
-| 29/04 | 17     |            |
-| 05/05 | 18     |            |
-| 06/05 | 19     |            |
-| 12/05 | 20     |            |
-| 13/05 | 21     |            |
+| 22/04 | 15     | Pthreads - Tópicos básicos |
+| 28/04 | 16     | Pthreads - Sincronização e Regiões Críticas – Exercício Soma Vetorial |
+| 29/04 | 17     | Pthreads – Sincronização e Regiões Críticas – Exercício Stencil |
+| 05/05 | 18     | OpenMP 01 – OpenMP Básico |
+| 06/05 | 19     | OpenMP 02 – OpenMP Divisão de trabalho  |
+| 12/05 | 20     | OpenMP 03 – OpenMP Sincronização |
+| 13/05 | 21     | OpenMP 03 – OpenMP Tasks |
 | 19/05 | 22     |            |
 | 20/05 | 23     |            |
 | 26/05 | 24     |            |
