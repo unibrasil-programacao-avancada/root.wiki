@@ -54,6 +54,8 @@ quando um thread é bloqueada, outra thread pode ser executado.
 
     - Quando uma thread termina, ele se junta ao processo (**join**).
 
+# Sistemas MIMD
+
 # [Hardware Paralelo](https://github.com/unibrasil-programacao-avancada/root/wiki/files/arquiteturas_paralelas.pdf)
 
 # [Fundamentos e Terminologias](https://github.com/unibrasil-programacao-avancada/root/wiki/files/fundamentos.pdf)
