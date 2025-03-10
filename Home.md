@@ -27,8 +27,8 @@
 | 10/03 | 03     | Introdução à Programação Avançada |
 | 11/03 | 04     | Arquiteturas Sequenciais |
 | 17/03 | 05     | Arquiteturas Paralelas |
-| 18/03 | 06     |            |
-| 24/03 | 07     |            |
+| 18/03 | 06     | Fundamentos e Terminologia        |
+| 24/03 | 07     | Métricas de Desempenho, Amdahl e Gustafson-Barsis |
 | 25/03 | 08     |            |
 | 31/03 | 09     | [_**Entrega TP0**_]            |
 | 01/04 | 10     |            |
