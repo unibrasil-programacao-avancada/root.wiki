@@ -88,9 +88,9 @@ quando um thread é bloqueada, outra thread pode ser executado.
 
 - Sistemas de Acesso Uniforme à Memória - **Uniform Memory Access**.
 
-- Em sistemas de memória compartilhada com múltiplos processadores multicore, a interconexão pode conectar todos os processadores diretamente à memória principal.
+- Em sistemas de memória compartilhada com múltiplos processadores multicore, a interconexão pode conectar **todos os processadores diretamente à memória principal**.
 
-- Neste tipo de sistema, o tempo para acessar todas as posições de memória será o mesmo para todos os núcleos.
+- Neste tipo de sistema, o **tempo para acessar todas as posições de memória será o mesmo** para todos os núcleos.
 
 ### Multicore NUMA
 
@@ -100,7 +100,7 @@ quando um thread é bloqueada, outra thread pode ser executado.
 
 - Cada processador pode ter uma **conexão direta com um bloco de memória principal**, e os processadores podem acessar os blocos de memória principal uns dos outros por meio de hardware especial integrado aos processadores.
 
-- Neste tipo de sistema, uma posição de memória ao qual um núcleo está diretamente conectado pode ser acessado mais rapidamente do que um local de memória que deve ser acessado por meio de outro chip.
+- Neste tipo de sistema, **uma posição de memória ao qual um núcleo está diretamente conectado pode ser acessado mais rapidamente** do que um local de memória que deve ser acessado por meio de outro chip.
 
 ## Memória Distribuída
 
