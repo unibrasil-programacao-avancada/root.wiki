@@ -68,11 +68,11 @@ quando um thread é bloqueada, outra thread pode ser executado.
 
     - Sistemas de Memória Distribuída
 
-# Memória Compartilhada
+## Memória Compartilhada
 
 [[images/shared-memory-system.png]]
 
-# Memória Distribuída
+## Memória Distribuída
 
 [[images/distributed-memory-system.png]]
 
