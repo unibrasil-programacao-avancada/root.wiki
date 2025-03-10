@@ -28,10 +28,10 @@
 | 11/03 | 04     | Arquiteturas Paralelas |
 | 17/03 | 05     | Fundamentos e Terminologia |
 | 18/03 | 06     | Métricas de Desempenho, Amdahl e Gustafson-Barsis |
-| 24/03 | 07     | Pthreads - Tópicos básicos. |
-| 25/03 | 08     | Pthreads - Sincronização e Regiões Críticas - Soma Vetorial |
-| 31/03 | 09     | [_**Entrega TP0**_] Pthreads - Sincronização e Regiões Críticas - Stencil |
-| 01/04 | 10     | Revisão e Exercícios           |
+| 24/03 | 07     | MPI 01 - Introdução e comunicações ponto-a-ponto. |
+| 25/03 | 08     | MPI 02 - Tipos derivados de dados |
+| 31/03 | 09     | [_**Entrega TP0**_] MPI 03 - Comunicações coletivas |
+| 01/04 | 10     | MPI 04 - Grupos e comunicadores   |
 | 07/04 | 11     | Seminário de Apresentação do TP 0 |
 | 08/04 | 12     | Seminário de Apresentação do TP 0 |
 | 14/04 | 13     | Seminário de Apresentação do TP 0 |
