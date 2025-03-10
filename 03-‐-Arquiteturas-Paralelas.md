@@ -56,6 +56,26 @@ quando um thread é bloqueada, outra thread pode ser executado.
 
 # Sistemas MIMD
 
+[[images/flynn-mimd.png]]
+
+- **Sistemas de múltiplas instruções, múltiplos dados** ou MIMD (_Multiple Instruction, Multiple Data_) suportam múltiplos fluxos de instruções simultâneas operando em múltiplos fluxos de dados. Assim, sistemas MIMD
+
+- Tipicamente consistem em uma coleção de unidades de processamento ou núcleos (**cores**) totalmente independentes, cada um dos quais tem sua própria unidade de controle e sua própria ALU.
+
+- Existem dois tipos principais de sistemas MIMD:
+
+    - Sistemas de Memória Compartilhada
+
+    - Sistemas de Memória Distribuída
+
+# Memória Compartilhada
+
+[[images/shared-memory-system.png]]
+
+# Memória Distribuída
+
+[[images/distributed-memory-system.png]]
+
 # [Hardware Paralelo](https://github.com/unibrasil-programacao-avancada/root/wiki/files/arquiteturas_paralelas.pdf)
 
 # [Fundamentos e Terminologias](https://github.com/unibrasil-programacao-avancada/root/wiki/files/fundamentos.pdf)
