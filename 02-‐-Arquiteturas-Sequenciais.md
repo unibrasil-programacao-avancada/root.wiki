@@ -74,4 +74,8 @@
 
 ## [Cache](https://github.com/unibrasil-programacao-avancada/root/wiki/files/memorias_cache.pdf)
 
-## [Memória Virtual](https://www.youtube.com/watch?v=WWRSxe0Ta_c)
+[[images/youtube.png]] [O que é a Memória Cache?](https://www.youtube.com/watch?v=yi0FhRqDJfo)
+
+## Memória Virtual
+
+[[images/youtube.png]] [Memória Virtual - Hardware e Software](https://www.youtube.com/watch?v=WWRSxe0Ta_c)
