@@ -24,14 +24,14 @@
 | 25/02 | 02     | [Lab] Preparação de Ambiente e Trabalho Prático 0  |
 | 03/03 | --     | _Feriado Nacional - Carnaval_ |
 | 04/03 | --     | _Feriado Nacional - Carnaval_ |
-| 10/03 | 03     | Introdução à Programação Avançada |
-| 11/03 | 04     | Arquiteturas Sequenciais |
-| 17/03 | 05     | Arquiteturas Paralelas |
-| 18/03 | 06     | Fundamentos e Terminologia        |
-| 24/03 | 07     | Métricas de Desempenho, Amdahl e Gustafson-Barsis |
-| 25/03 | 08     |            |
-| 31/03 | 09     | [_**Entrega TP0**_]            |
-| 01/04 | 10     |            |
+| 10/03 | 03     | Introdução à Programação Avançada. Arquiteturas Sequenciais. |
+| 11/03 | 04     | Arquiteturas Paralelas |
+| 17/03 | 05     | Fundamentos e Terminologia |
+| 18/03 | 06     | Métricas de Desempenho, Amdahl e Gustafson-Barsis |
+| 24/03 | 07     | Pthreads - Tópicos básicos. |
+| 25/03 | 08     | Pthreads - Sincronização e Regiões Críticas - Soma Vetorial |
+| 31/03 | 09     | [_**Entrega TP0**_] Pthreads - Sincronização e Regiões Críticas - Stencil |
+| 01/04 | 10     | Revisão e Exercícios           |
 | 07/04 | 11     | Seminário de Apresentação do TP 0 |
 | 08/04 | 12     | Seminário de Apresentação do TP 0 |
 | 14/04 | 13     | Seminário de Apresentação do TP 0 |
