@@ -27,7 +27,7 @@
 | 10/03 | 03     | Introdução à Programação Avançada. Arquiteturas Sequenciais. |
 | 11/03 | 04     | Arquiteturas Paralelas |
 | 17/03 | 05     | Fundamentos e Terminologia |
-| 18/03 | 06     | Métricas de Desempenho, Amdahl e Gustafson-Barsis |
+| 18/03 | 06     | [Lab] Exercício Cache |
 | 24/03 | 07     | MPI 01 - Introdução e comunicações ponto-a-ponto. |
 | 25/03 | 08     | MPI 02 - Tipos derivados de dados |
 | 31/03 | 09     | MPI 03 - Comunicações coletivas [_**Entrega TP0**_] |
@@ -37,17 +37,17 @@
 | 14/04 | 13     | Seminário de Apresentação do TP 0 |
 | 15/04 | 14     | **Avaliação 1º Bimestre** |
 | 21/04 | --     | _Feriado Nacional - Tiradentes_ |
-| 22/04 | 15     | Pthreads - Tópicos básicos |
-| 28/04 | 16     | Pthreads - Sincronização e Regiões Críticas – Exercício Soma Vetorial |
-| 29/04 | 17     | Pthreads – Sincronização e Regiões Críticas – Exercício Stencil |
-| 05/05 | 18     | OpenMP 01 – OpenMP Básico |
-| 06/05 | 19     | OpenMP 02 – OpenMP Divisão de trabalho  |
-| 12/05 | 20     | OpenMP 03 – OpenMP Sincronização |
-| 13/05 | 21     | OpenMP 03 – OpenMP Tasks |
-| 19/05 | 22     |            |
-| 20/05 | 23     |            |
-| 26/05 | 24     |            |
-| 27/05 | 25     |            |
+| 22/04 | 15     | Métricas de Desempenho  |
+| 28/04 | 16     | Amdahl e Gustafson-Barsis |
+| 29/04 | 17     | Pthreads - Tópicos básicos |
+| 05/05 | 18     | Pthreads - Sincronização e Regiões Críticas   |
+| 06/05 | 19     | [Lab] Pthreads – Exercício Soma Vetorial  |
+| 12/05 | 20     | Pthreads – Sincronização e Regiões Críticas |
+| 13/05 | 21     | [Lab] Pthreads – Exercício Stencil|
+| 19/05 | 22     |  OpenMP 01 – OpenMP Básico          |
+| 20/05 | 23     |  OpenMP 02 – OpenMP Divisão de trabalho          |
+| 26/05 | 24     |  OpenMP 03 – OpenMP Sincronização          |
+| 27/05 | 25     |  OpenMP 03 – OpenMP Tasks          |
 | 02/06 | 26     |            |
 | 03/06 | 27     |            |
 | 09/06 | 28     |            |
