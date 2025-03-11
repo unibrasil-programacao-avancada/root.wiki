@@ -21,13 +21,13 @@
 | Dia   | Aula   | Tópicos |
 | :----:| :----: | :----     |
 | 24/02 | 01     | Apresentação da Disciplina  |
-| 25/02 | 02     | [Lab] Preparação de Ambiente e Trabalho Prático 0  |
+| 25/02 | 02     | **[Lab]** Preparação de Ambiente e Trabalho Prático 0  |
 | 03/03 | --     | _Feriado Nacional - Carnaval_ |
 | 04/03 | --     | _Feriado Nacional - Carnaval_ |
 | 10/03 | 03     | Introdução à Programação Avançada. Arquiteturas Sequenciais. |
 | 11/03 | 04     | Arquiteturas Paralelas |
 | 17/03 | 05     | Fundamentos e Terminologia |
-| 18/03 | 06     | [Lab] Exercício Cache |
+| 18/03 | 06     | **[Lab]** Exercício Cache |
 | 24/03 | 07     | MPI 01 - Introdução e comunicações ponto-a-ponto. |
 | 25/03 | 08     | MPI 02 - Tipos derivados de dados |
 | 31/03 | 09     | MPI 03 - Comunicações coletivas [_**Entrega TP0**_] |
@@ -41,9 +41,9 @@
 | 28/04 | 16     | Amdahl e Gustafson-Barsis |
 | 29/04 | 17     | Pthreads - Tópicos básicos |
 | 05/05 | 18     | Pthreads - Sincronização e Regiões Críticas   |
-| 06/05 | 19     | [Lab] Pthreads – Exercício Soma Vetorial  |
+| 06/05 | 19     | **[Lab]** Pthreads – Exercício Soma Vetorial  |
 | 12/05 | 20     | Pthreads – Sincronização e Regiões Críticas |
-| 13/05 | 21     | [Lab] Pthreads – Exercício Stencil|
+| 13/05 | 21     | **[Lab]** Pthreads – Exercício Stencil|
 | 19/05 | 22     |  OpenMP 01 – OpenMP Básico          |
 | 20/05 | 23     |  OpenMP 02 – OpenMP Divisão de trabalho          |
 | 26/05 | 24     |  OpenMP 03 – OpenMP Sincronização          |
