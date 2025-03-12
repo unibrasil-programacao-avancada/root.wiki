@@ -10,7 +10,7 @@
 | 06 - Jogo de Estratégia | Otávio Mello, Henrique da Rocha, Marcos de Souza |
 | 07 - Máquina de Verificação Automatizada | Lucas da Silva, Thiago Silva, Eduardo de Oliveira | 
 | 08 - Ring Camarada | Luiz de Oliveira, Mateus Regnel |
-| 09 - Teleférico | |
+| 09 - Teleférico | Lucas Caron, Leonardo Lemes |
 | 10 - Altura Mínima | |
 | 11 - Férias Cansativas | |
 | 12 - Torres de 2 | |
