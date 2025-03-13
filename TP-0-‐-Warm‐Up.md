@@ -11,7 +11,7 @@
 | 07 - Máquina de Verificação Automatizada | Lucas da Silva, Thiago Silva, Eduardo de Oliveira | 
 | 08 - Ring Camarada | Luiz de Oliveira, Mateus Regnel |
 | 09 - Teleférico | Lucas Caron, Leonardo Lemes |
-| 10 - Altura Mínima | |
+| 10 - Altura Mínima | Douglas Haber, leoalvesunibrasil@gmail.com, lenkiuleo@gmail.com, Guitof66@gmail.com |
 | 11 - Férias Cansativas | |
 | 12 - Torres de 2 | |
 
