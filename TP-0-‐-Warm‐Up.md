@@ -1,20 +1,3 @@
-# Equipes
-
-| Trabalho      | Time     |
-| :---        |    :----   |         
-| 01 - A Tecla ENTER do Sr. King  | Ana Sitoni, Lucas Ramalho, Diego Rosar | 
-| 02 - Aritmética com Morse | Bernardo Rodrigues, Brayan da Silva, João Wotekoski | 
-| 03 - Competição | Henrique Bicudo, João Godoy |
-| 04 - Dígitos Diferentes | Enzo Salles, Rafael Dulcio, Gustavo de Lima |
-| 05 - Fatorial | Nicolas Lovato, Gustavo da Silva, Alessandro Sydorak |
-| 06 - Jogo de Estratégia | Otávio Mello, Henrique da Rocha, Marcos de Souza |
-| 07 - Máquina de Verificação Automatizada | Lucas da Silva, Thiago Silva, Eduardo de Oliveira | 
-| 08 - Ring Camarada | Luiz de Oliveira, Mateus Regnel |
-| 09 - Teleférico | Lucas Caron, Leonardo Lemes |
-| 10 - Altura Mínima | Douglas Haber, leoalvesunibrasil@gmail.com, lenkiuleo@gmail.com, Guitof66@gmail.com |
-| 11 - Férias Cansativas | |
-| 12 - Torres de 2 | |
-
 # Instruções
 
 ## Entrega: 23h59 de 31/03/25
