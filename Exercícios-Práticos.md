@@ -2,12 +2,23 @@
 
 ## Objetivos
 
-- Implementar na linguagem C as duas funções para soma dos valores de uma matriz disponíveis no último slide da seção sobre [Caches](https://github.com/unibrasil-programacao-avancada/root/wiki/files/memorias_cache.pdf).
+1. Implementar na linguagem C as duas funções para soma dos valores de uma matriz disponíveis no último slide da seção sobre [Caches](https://github.com/unibrasil-programacao-avancada/root/wiki/files/memorias_cache.pdf).
 
-- Testar as implementações para tamanhos de matrizes que
-    - Caibam dentro da memória cache da máquina usada
-    - Extrapolem o tamanho da memória cache disponível
+2. Testar as implementações para tamanhos de matrizes que
+    1. Caibam dentro da memória cache da máquina usada
+    2. Extrapolem o tamanho da memória cache disponível
 
-- Plotar um gráfico _Tamanho da Matriz X Tempo de Execução_ comparando com as curvas geradas para as duas funções. 
+3. Plotar um gráfico _Tamanho da Matriz X Tempo de Execução_ comparando as curvas geradas para as duas funções. 
 
-- Analisar o limiar relativo ao tamanho das matrizes a partir do qual o desempenho de uma das funções supera a outra.
+4. Analisar o limiar relativo ao tamanho das matrizes a partir do qual o desempenho de uma das funções supera a outra.
+
+## Entrega
+
+- O exercício prático é **individual**.
+
+- Data limite: **21/03/25 até às 23h59**
+
+- Crie um repositório **privado** na organização `unibrasil-programacao-avancada` do GitHub seguindo a nomenclatura:
+    - `exercicios-praticos-<NUMERO DE MATRÍCULA>`
+
+- O arquivo com o código fonte deve ter o nome `ep1_cache.c`.
