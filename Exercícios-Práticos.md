@@ -22,3 +22,13 @@
     - `exercicios-praticos-<NUMERO DE MATRÍCULA>`
 
 - O arquivo com o código fonte deve ter o nome `ep1_cache.c`.
+
+## Documentação
+
+Toda a documentação deve ser feita no arquivo `README.MD` do repositório criado.
+
+1. Tamanho da memória cache (L1, L2 e L3) da máquina usada para testes.
+
+2. Gráfico _Tamanho da Matriz X Tempo de Execução_
+
+3. Análise dos valores a partir do qual uma função supera a outra em desempenho.
