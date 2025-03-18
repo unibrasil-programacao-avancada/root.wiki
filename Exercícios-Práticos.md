@@ -8,6 +8,6 @@
     - Caibam dentro da memória cache da máquina usada
     - Extrapolem o tamanho da memória cache disponível
 
-- Plotar um gráfico _Tamanho das Matrizes X Tempo de Execução_ comparando com as curvas geradas para as duas funções. 
+- Plotar um gráfico _Tamanho da Matriz X Tempo de Execução_ comparando com as curvas geradas para as duas funções. 
 
 - Analisar o limiar relativo ao tamanho das matrizes a partir do qual o desempenho de uma das funções supera a outra.
