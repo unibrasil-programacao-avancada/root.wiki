@@ -45,7 +45,7 @@ Toda a documentação deve ser feita no arquivo `README.MD` do repositório cria
 
 O exercício prático é **individual**.
 
-Data limite: 28/03/25 até às 23h59
+Data limite: **28/03/25 até às 23h59**.
 
 ## Roteiro
 
