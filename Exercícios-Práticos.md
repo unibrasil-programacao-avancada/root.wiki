@@ -35,7 +35,7 @@ Toda a documentação deve ser feita no arquivo `README.MD` do repositório cria
 
 4. Análise dos valores a partir do qual uma função supera a outra em desempenho.
 
-# EP 2 - Envio Padrão de Mensagens MPI
+# EP 2 - Envio de Mensagens MPI
 
 ## Objetivos
 
