@@ -49,7 +49,7 @@ Data limite: **28/03/25 até às 23h59**.
 
 ## Roteiro
 
-1. Implemente, na linguagem C, o código disponível na página 25 dos [slides sobre MPI](https://github.com/unibrasil-programacao-avancada/root/wiki/files/mpi.pdf).
+1. Implemente, na linguagem C, o código disponível na página 24 dos [slides sobre MPI](https://github.com/unibrasil-programacao-avancada/root/wiki/files/mpi.pdf).
 
 2. Modifique o código para:
     - Fazer o processo de `rank 0` sincronizar a recepção das mensagens enviadas pelos demais processos. Use a função `MPI_Probe`.
