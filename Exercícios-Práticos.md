@@ -52,9 +52,9 @@ Data limite: 28/03/25 até às 23h59
 1. Implemente, na linguagem C, o código disponível na página 25 dos [slides sobre MPI](https://github.com/unibrasil-programacao-avancada/root/wiki/files/mpi.pdf).
 
 2. Modifique o código para:
-    - Fazer o processo de `rank` 0 sincronizar a recepção das mensagens enviadas pelos demais processos. Use a função `MPI_Probe`.
-    - Fazer o processo de `rank` 0 obter o número de elementos recebidos em cada mensagem enviada pelos demais processos. Use a função `MPI_Get_count`.
-    - Fazer o processo de `rank` 0 imprimir a quantidade de elementos enviados pelos demais processos.
+    - Fazer o processo de `rank 0` sincronizar a recepção das mensagens enviadas pelos demais processos. Use a função `MPI_Probe`.
+    - Fazer o processo de `rank 0` obter o número de elementos recebidos em cada mensagem enviada pelos demais processos. Use a função `MPI_Get_count`.
+    - Fazer o processo de `rank 0` imprimir a quantidade de elementos enviados pelos demais processos.
 
 3. O arquivo com o código fonte deve ser nomeado como `ep2_mpi_alive.c`.
 
