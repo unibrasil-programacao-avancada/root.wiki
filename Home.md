@@ -30,7 +30,7 @@
 | 17/03 | 05     | Fundamentos e Terminologia |
 | 18/03 | 06     | **[Lab]** Exercício Cache |
 | 24/03 | 07     | MPI 01 - Introdução e comunicações ponto-a-ponto. |
-| 25/03 | 08     | MPI 02 - Tipos derivados de dados |
+| 25/03 | 08     | **[Lab]** MPI 02 - Tipos derivados de dados |
 | 31/03 | 09     | [_**Entrega TP0**_] MPI 03 - Comunicações coletivas, MPI 04 - Grupos e comunicadores |
 | 01/04 | 10     | Seminários TP0 - Desafios: 10, 11, 05, 06, 07   |
 | 07/04 | 11     | Seminários TP0 - Desafios: 04, 02, 09, 08, 03, 11  |
