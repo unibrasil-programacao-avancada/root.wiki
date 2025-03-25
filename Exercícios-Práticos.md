@@ -34,3 +34,24 @@ Toda a documentação deve ser feita no arquivo `README.MD` do repositório cria
 3. Gráfico _Tamanho da Matriz X Tempo de Execução_
 
 4. Análise dos valores a partir do qual uma função supera a outra em desempenho.
+
+# EP 2 - Envio Padrão de Mensagens MPI
+
+## Objetivos
+
+1. Praticar o modo padrão de troca de mensagens via MPI.
+
+## Roteiro
+
+1. Implemente, na linguagem C, o código disponível na página 25 dos [slides sobre MPI](https://github.com/unibrasil-programacao-avancada/root/wiki/files/mpi.pdf).
+
+2. Modifique o código para:
+    - Fazer o processo de `rank` 0 sincronizar a recepção das mensagens enviadas pelos demais processos. Use a função `MPI_Probe`.
+    - Fazer o processo de `rank` 0 obter o número de elementos recebidos em cada mensagem enviada pelos demais processos. Use a função `MPI_Get_count`.
+    - Fazer o processo de `rank` 0 imprimir a quantidade de elementos enviados pelos demais processos.
+
+3. O arquivo com o código fonte deve ser nomeado como `ep2_alive.c` e deve ser salvo em uma pasta de nome `mpi`.
+
+4. O código deve ser enviado para o repositório privado criado no exercício prático 1.
+
+5. Adicione uma nova seção ao arquivo `README.MD` para descrever o funcionamento do código implementado e das funções MPI utilizadas.
