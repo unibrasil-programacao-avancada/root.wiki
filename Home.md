@@ -31,12 +31,12 @@
 | 18/03 | 06     | **[Lab]** Exercício Cache |
 | 24/03 | 07     | MPI 01 - Introdução e comunicações ponto-a-ponto. |
 | 25/03 | 08     | **[Lab]** MPI 02 - Tipos derivados de dados |
-| 31/03 | 09     | [_**Entrega TP0**_] MPI 03 - Comunicações coletivas, MPI 04 - Grupos e comunicadores |
-| 01/04 | 10     | Seminários TP0 - Desafios: 10, 11, 05, 06, 07   |
-| 07/04 | 11     | Seminários TP0 - Desafios: 04, 02, 09, 08, 03, 11  |
-| 08/04 | 12     | **Não haverá aula** | 
-| 14/04 | 13     | **Avaliação 1º Bimestre** |
-| 15/04 | 14     | **Não haverá aula** |
+| 31/03 | 09     | [_**Entrega TP0**_] MPI 03 - Comunicações coletivas,  |
+| 01/04 | 10     | MPI 04 - Grupos e comunicadores   |
+| 07/04 | 11     | Seminários TP0 - Desafios: 10, 11, 05, 02 |
+| 08/04 | 12     | Seminários TP0 - Desafios: 06, 07, 04, 09 | 
+| 14/04 | 13     | Seminários TP0 - Desafios: 08, 03, 11 |
+| 15/04 | 14     | **Avaliação 1º Bimestre** |
 | 21/04 | --     | _Feriado Nacional - Tiradentes_ |
 | 22/04 | 15     | Métricas de Desempenho  |
 | 28/04 | 16     | Amdahl e Gustafson-Barsis |
