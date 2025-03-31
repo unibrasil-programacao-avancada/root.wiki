@@ -86,9 +86,35 @@ Data limite: **07/04/25 até às 23h59**.
     - Qual o tamanho mínimo de cache (bytes) para que as etapas de envio de mensagem possam explorar tanto a localidade temporal quanto a espacial? Assuma que cada caracter ocupe apenas 1 byte na memória.
     - Qual o modelo de arquitetura de memória, compartilhada ou distribuída, é utilizado neste código para programação paralela? Justifique.
 
-3. O arquivo com o código fonte deve ser nomeado como `ep3_mpi_greetings.c`.
+4. O arquivo com o código fonte deve ser nomeado como `ep3_mpi_greetings.c`.
+
+5. O código deve ser enviado para o repositório privado criado no exercício prático 1.
+
+6. Adicione uma nova seção ao arquivo `README.md` para descrever o funcionamento do código implementado e das funções MPI utilizadas.
+
+# EP 4 - Tipos Derivados em  MPI
+
+## Objetivos
+
+1. Praticar o uso de tipos derivados em MPI. O foco será no tipo `vector`.
+
+## Entrega
+
+O exercício prático é **individual**.
+
+Data limite: **07/04/25 até às 23h59**.
+
+## Roteiro
+
+1. Usando a linguagem C, complete a implementação do código disponível na página 54 dos [slides sobre MPI](https://github.com/unibrasil-programacao-avancada/root/wiki/files/mpi.pdf).
+
+2. Funcionamento do código:
+    - Criar uma matriz de tamanho 2 x 2 (pelo menos).
+    - Um processo de `rank 0` deverá fazer 2 envios, cada um para uma coluna diferente da matriz.
+    - O processo receptor deverá imprimir o seu próprio `rank` e as colunas recebidas. 
+
+3. O arquivo com o código fonte deve ser nomeado como `ep4_mpi_vector.c`.
 
 4. O código deve ser enviado para o repositório privado criado no exercício prático 1.
 
 5. Adicione uma nova seção ao arquivo `README.md` para descrever o funcionamento do código implementado e das funções MPI utilizadas.
-
