@@ -61,3 +61,33 @@ Data limite: **28/03/25 até às 23h59**.
 4. O código deve ser enviado para o repositório privado criado no exercício prático 1.
 
 5. Adicione uma nova seção ao arquivo `README.MD` para descrever o funcionamento do código implementado e das funções MPI utilizadas.
+
+# EP 3 - Mensagens em Buffer  MPI
+
+## Objetivos
+
+1. Praticar o uso de buffer no envio de mensagens via MPI.
+
+## Entrega
+
+O exercício prático é **individual**.
+
+Data limite: **04/04/25 até às 23h59**.
+
+## Roteiro
+
+1. Implemente, na linguagem C, o código disponível na página 30 dos [slides sobre MPI](https://github.com/unibrasil-programacao-avancada/root/wiki/files/mpi.pdf).
+
+2. Modifique o código para:
+    - Cada processo imprima a mensagem "Argh!" quando encontrar o seu próprio `rank` na etapa de recepção das mensagens.
+
+3. Responda as seguintes questões:
+    - Nas etapas de envio e recepção, quais variáveis exibem localidade temporal?
+    - Qual o tamanho mínimo de cache (bytes) para que as etapas de envio de mensagem possam explorar tanto a localidade temporal quanto a espacial? Assuma que cada caracter ocupe apenas 1 byte na memória.
+
+3. O arquivo com o código fonte deve ser nomeado como `ep3_mpi_greetings.c`.
+
+4. O código deve ser enviado para o repositório privado criado no exercício prático 1.
+
+5. Adicione uma nova seção ao arquivo `README.md` para descrever o funcionamento do código implementado e das funções MPI utilizadas.
+
