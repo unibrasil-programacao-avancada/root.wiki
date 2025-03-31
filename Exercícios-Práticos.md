@@ -84,6 +84,7 @@ Data limite: **04/04/25 até às 23h59**.
 3. Responda as seguintes questões:
     - Nas etapas de envio e recepção, quais variáveis exibem localidade temporal?
     - Qual o tamanho mínimo de cache (bytes) para que as etapas de envio de mensagem possam explorar tanto a localidade temporal quanto a espacial? Assuma que cada caracter ocupe apenas 1 byte na memória.
+    - Qual o modelo de arquitetura de memória, compartilhada ou distribuída, é utilizado neste código para programação paralela? Justifique.
 
 3. O arquivo com o código fonte deve ser nomeado como `ep3_mpi_greetings.c`.
 
