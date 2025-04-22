@@ -38,19 +38,19 @@
 | 14/04 | 13     | Seminários TP0 - Desafios: 08, 03, 11 |
 | 15/04 | 14     | **Avaliação 1º Bimestre** |
 | 21/04 | --     | _Feriado Nacional - Tiradentes_ |
-| 22/04 | 15     | Métricas de Desempenho  |
-| 28/04 | 16     | Amdahl e Gustafson-Barsis |
-| 29/04 | 17     | Pthreads - Tópicos básicos |
-| 05/05 | 18     | Pthreads - Sincronização e Regiões Críticas   |
-| 06/05 | 19     | **[Lab]** Pthreads – Exercício Soma Vetorial  |
-| 12/05 | 20     | Pthreads – Sincronização e Regiões Críticas |
+| 22/04 | 15     | Pthreads - Tópicos básicos  |
+| 28/04 | 16     | Pthreads - Sincronização e Regiões Críticas |
+| 29/04 | 17     | **[Lab]** Pthreads – Exercício Soma Vetorial |
+| 05/05 | 18     |    |
+| 06/05 | 19     |   |
+| 12/05 | 20     |  |
 | 13/05 | 21     | **[Lab]** Pthreads – Exercício Stencil|
 | 19/05 | 22     |  OpenMP 01 – OpenMP Básico          |
 | 20/05 | 23     |  OpenMP 02 – OpenMP Divisão de trabalho          |
 | 26/05 | 24     |  OpenMP 03 – OpenMP Sincronização          |
 | 27/05 | 25     |  OpenMP 03 – OpenMP Tasks          |
-| 02/06 | 26     |            |
-| 03/06 | 27     |            |
+| 02/06 | 26     | Métricas de Desempenho           |
+| 03/06 | 27     | Amdahl e Gustafson-Barsis           |
 | 09/06 | 28     |            |
 | 10/06 | 29     |            |
 | 16/06 | 30     |            |
