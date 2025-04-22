@@ -9,8 +9,6 @@
 
 $APS = \frac{NP}{VP}$
 
-$NE = EE \times \frac{VB - VP - 1}{EC} \times APS$
-
 | Símbolo | Significado |
 |:---:|:----|
 | x | Entregue no prazo |
