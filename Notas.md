@@ -1,3 +1,18 @@
+# Cômputo de Notas
+
+- **VB:** Valor do Bimestre (10 pts)
+- **VP:** Valor da Prova (5 pts)
+- **NP:** Nota da Prova
+- **EC:** Número de Exercícios Complementares 
+- **EE:** Número de Exercícios Complementares Entregues
+- **NE:** Nota Final de Todos Exercícios Complementares
+
+$APS = \frac{NP}{VP}$
+
+$NE = EE \times \frac{VB - VP - 1}{EC} \times APS$
+
+## [Calculadora de Notas](https://app.spreadshare.ca/view?id=ead1179467b5431292e8ded996357eaa)
+
 RA | TP0 | EP1 | EP2 | EP3 | EP4 | P1 |
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|
 2017100021| 4,0  | x  | x  | x  |   |   |
