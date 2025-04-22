@@ -3,13 +3,13 @@
 - **VB:** Valor do Bimestre (10 pts)
 - **VP:** Valor da Prova (5 pts)
 - **NP:** Nota da Prova
-- **EC:** Número de Exercícios Complementares 
-- **EE:** Número de Exercícios Complementares Entregues
-- **NE:** Nota Final de Todos Exercícios Complementares
+- **EP:** Número de Exercícios Práticos
+- **EE:** Número de Exercícios Práticos Entregues
+- **NE:** Nota Final de Todos Exercícios Práticos
 
 $APS = \frac{NP}{VP}$
 
-$NE = \frac{1}{EC} \times EE + APS$
+$NE = \frac{1}{EP} \times EE + APS$
 
 | Símbolo | Significado |
 |:---:|:----|
