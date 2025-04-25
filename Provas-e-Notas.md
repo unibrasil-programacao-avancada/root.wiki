@@ -42,7 +42,7 @@ RA | TP0 | EP1 | EP2 | EP3 | EP4 | P1 |
 2023200391| 3,0  | $\emptyset$  | $\emptyset$  | $\emptyset$  | $\emptyset$  | 1,0  |
 2023103996| 4,0  | x  | x  | $\emptyset$  | $\emptyset$  | 1,0  |
 2022101608| 3,0  | x  | x  |  x | x  | 1,0  |
-2023200093| 3,0  | x  | x  | $\emptyset$  | $\emptyset$  | 0,5  |
+2023200093| 3,0  | $\emptyset$  | x  | $\emptyset$  | $\emptyset$  | 0,5  |
 2023100247| 4,0  | x  | x  | $\emptyset$  | $\emptyset$  | 1,5  |
 2023101873| 1,5  | x  | x  | x  | x  | 3,0  |
 2023103773| 4,0  | x  | x  | x  | x  | 3,0  |
