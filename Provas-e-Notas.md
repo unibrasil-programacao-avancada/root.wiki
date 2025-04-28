@@ -10,7 +10,7 @@
 
 $APS = \frac{NP}{VP}$
 
-$NB = \left\lceil NE + P1 + APS \~ \right\rceil$
+$NB = \left\lceil TP0 + P1 + NE + APS \~ \right\rceil$
 
 | Símbolo | Significado |
 |:---:|:----|
