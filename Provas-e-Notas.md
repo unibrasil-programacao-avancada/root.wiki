@@ -9,6 +9,8 @@
 
 $APS = \frac{NP}{VP}$
 
+$NB = \left\lceil \sum\limits_{i = 1}^{3}(Li) + P1 + APS \~ \right\rceil$
+
 | Símbolo | Significado |
 |:---:|:----|
 | x | Entregue no prazo |
