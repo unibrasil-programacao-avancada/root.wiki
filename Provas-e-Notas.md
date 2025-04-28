@@ -14,9 +14,8 @@ $NB = \left\lceil TP0 + P1 + NE + APS \~ \right\rceil$
 
 | Símbolo | Significado |
 |:---:|:----|
-| x | Entregue no prazo |
+| x | Entregue  |
 | $\emptyset$ | Não entregue |
-| $\neg$ | Entregue fora das especificações |
 
 
 RA | TP0 | EP1 | EP2 | EP3 | EP4 | P1 | NE | APS | NB1|
