@@ -11,8 +11,6 @@
 
 $APS = \frac{NP}{VP}$
 
-$NE = \frac{1}{EP} \times EE \times APS$
-
 | Símbolo | Significado |
 |:---:|:----|
 | x | Entregue no prazo |
