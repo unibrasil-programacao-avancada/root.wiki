@@ -27,7 +27,7 @@ O código implementado deverá ser entregue (`commit` e `push`) até às 20h do 
 ## Instruções
 
 1. Crie o arquivo `sum_entries.c` dentro da pasta `pthreads`.
-2. No arquivo criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para somar todas as posições de um vetor com $2^27$ elementos. Inicie cada posição do vetor com valor 1.
+2. No arquivo criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para somar todas as posições de um vetor com $2^{27}$ elementos. Inicie cada posição do vetor com valor 1.
 
 ## Entrega
 
