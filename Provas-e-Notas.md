@@ -5,8 +5,6 @@
 - **VB:** Valor do Bimestre (10 pts)
 - **VP:** Valor da Prova (5 pts)
 - **NP:** Nota da Prova
-- **EP:** Número de Exercícios Práticos
-- **EE:** Número de Exercícios Práticos Entregues
 - **NE:** Nota Final de Todos Exercícios Práticos
 
 $APS = \frac{NP}{VP}$
