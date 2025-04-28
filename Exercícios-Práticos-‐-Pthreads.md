@@ -17,3 +17,18 @@ No arquivo `threads_id.c`, escreva um código que crie 8 threads. Cada thread de
 # Entrega
 
 O código implementado deverá ser entregue (`commit` e `push`) até às 20h do dia 29/04. Na sequência, os script de verificação será executado e a entrega confirmada.
+
+# EP 6 - Soma de Elementos de um Vetor
+
+## Preparação
+
+1. Execute os passos de Preparação do EP 5 caso não tenham sido realizados.
+
+# Instruções
+
+1. Crie o arquivo `sum_entries.c` dentro da pasta `pthreads`.
+2. No arquivo criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para somar todas as posições de um vetor com $2^27$ elementos. Inicie cada posição do vetor com valor 1.
+
+# Entrega
+
+O código implementado deverá ser entregue (`commit` e `push`) até às 19h do dia 05/05. Na sequência, os script de verificação será executado e a entrega confirmada.
