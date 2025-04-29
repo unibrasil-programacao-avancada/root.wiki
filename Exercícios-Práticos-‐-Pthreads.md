@@ -31,4 +31,4 @@ O código implementado deverá ser entregue (`commit` e `push`) até às 20h do 
 
 ## Entrega
 
-O código implementado deverá ser entregue (`commit` e `push`) até às 19h do dia 05/05. Na sequência, os script de verificação será executado e a entrega confirmada.
+O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 05/05. Na sequência, os script de verificação será executado e a entrega confirmada.
