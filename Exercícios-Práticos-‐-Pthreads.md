@@ -32,3 +32,18 @@ O código implementado deverá ser entregue (`commit` e `push`) até às 20h do 
 ## Entrega
 
 O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 05/05. Na sequência, os script de verificação será executado e a entrega confirmada.
+
+# EP 7 - Soma Vetorial
+
+## Preparação
+
+1. Execute os passos de Preparação do EP 5 caso não tenham sido realizados.
+
+## Instruções
+
+1. Crie o arquivo `sum_vectors.c` dentro da pasta `pthreads`.
+2. No arquivo criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para fazer a soma vetorial `R[0..N] = A[0..N] + B[0..N]`. Todos os vetores devem ter $2^{27}$ elementos e os vetores `A`e `B` devem ser iniciados com `A[i] = B[i] = i`.
+
+## Entrega
+
+O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 12/05. Na sequência, os script de verificação será executado e a entrega confirmada.
