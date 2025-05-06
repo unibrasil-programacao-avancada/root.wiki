@@ -16,7 +16,7 @@ $NB1 = \left\lceil TP0 + P1 + NE + APS \~ \right\rceil$
 | Símbolo | Significado |
 |:---:|:----|
 | x | Entregue  |
-| $\emptyset$ | Não entregue ou Entregue fora da specificação ou Presença de código gerado por IA |
+| $\emptyset$ | Não entregue ou Entregue fora da especificação ou Presença de código gerado por IA |
 
 ## 1º Bimestre
 RA | TP0 | EP1 | EP2 | EP3 | EP4 |
