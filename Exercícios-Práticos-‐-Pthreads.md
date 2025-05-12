@@ -47,3 +47,28 @@ O código implementado deverá ser entregue (`commit` e `push`) até às 21h do 
 ## Entrega
 
 O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 12/05. Na sequência, os script de verificação será executado e a entrega confirmada.
+
+# EP 8 - Reversão de Matriz
+
+## Preparação
+
+1. Execute os passos de Preparação do EP 5 caso não tenham sido realizados.
+
+## Instruções
+
+1. Crie o arquivo `matrix_reverse.c` dentro da pasta `pthreads`.
+2. No arquivo criado, escreva um programa que inverta os valores das linhas de uma matriz 3x3 de  números inteiros e imprima a matriz resultante na tela. A inversão de cada linha da matriz  deve ser realizada em paralelo por threads. 
+
+Por exemplo, para a seguinte matriz:  
+1 2 3  
+4 5 6  
+7 8 9  
+
+O programa deve gerar a seguinte matriz resultante:  
+3 2 1  
+6 5 4  
+9 8 7
+
+## Entrega
+
+O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 19/05. Na sequência, os script de verificação será executado e a entrega confirmada.
