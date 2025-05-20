@@ -69,6 +69,17 @@ O programa deve gerar a seguinte matriz resultante:
 6 5 4  
 9 8 7
 
+# EP  - Busca Sequencial
+
+## Preparação
+
+1. Execute os passos de Preparação do EP 5 caso não tenham sido realizados.
+
+## Instruções
+
+1. Crie o arquivo `sequential_search.c` dentro da pasta `pthreads`.
+2. No arquivo criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para buscar um valor no vetor com $2^{27}$ elementos. Inicie cada posição do vetor com valor $i + 1$.
+
 ## Entrega
 
-O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 19/05. Na sequência, os script de verificação será executado e a entrega confirmada.
+O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 05/05. Na sequência, os script de verificação será executado e a entrega confirmada.
