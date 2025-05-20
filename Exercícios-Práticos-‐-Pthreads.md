@@ -69,6 +69,10 @@ O programa deve gerar a seguinte matriz resultante:
 6 5 4  
 9 8 7
 
+## Entrega
+
+O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 19/05. Na sequência, os script de verificação será executado e a entrega confirmada.
+
 # EP9  - Busca Sequencial
 
 ## Preparação
