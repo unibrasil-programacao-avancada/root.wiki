@@ -69,7 +69,7 @@ O programa deve gerar a seguinte matriz resultante:
 6 5 4  
 9 8 7
 
-# EP  - Busca Sequencial
+# EP9  - Busca Sequencial
 
 ## Preparação
 
