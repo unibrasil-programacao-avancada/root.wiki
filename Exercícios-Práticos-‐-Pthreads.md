@@ -82,7 +82,7 @@ O código implementado deverá ser entregue (`commit` e `push`) até às 21h do 
 ## Instruções
 
 1. Crie o arquivo `sequential_search.c` dentro da pasta `pthreads`.
-2. No arquivo criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para buscar um valor no vetor com $2^{27}$ elementos. Inicie cada posição do vetor com valor $i + 1$.
+2. No arquivo criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para buscar um valor no vetor com $2^{27}$ elementos. Inicie cada posição do vetor com valor $i + 1$. Testar para valor existente e não existente no vetor.
 
 ## Entrega
 
