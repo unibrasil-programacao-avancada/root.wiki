@@ -82,7 +82,9 @@ O código implementado deverá ser entregue (`commit` e `push`) até às 21h do 
 ## Instruções
 
 1. Crie o arquivo `sequential_search.c` dentro da pasta `pthreads`.
-2. No arquivo criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para buscar um valor no vetor com $2^{27}$ elementos. Inicie cada posição do vetor com valor $i + 1$. Testar para valor existente e não existente no vetor.
+2. No arquivo `sequential_search.c` crie duas funções: `void serial_sequential_search()` e `void parallel_sequential_search(int num_threads)`.
+3. No arquivo `main.c` faça as chamadas das duas funções criadas.
+4. No arquivo `sequential_search.c`criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para buscar um valor no vetor com $2^{27}$ elementos. Inicie cada posição do vetor com valor $i + 1$. Testar para valor existente e não existente no vetor. A função `void serial_sequential_search()` deve implementar uma busca serial no vetor. A função `void parallel_sequential_search(int num_threads)` deve implementar a busca paralela no vetor.
 
 ## Entrega
 
