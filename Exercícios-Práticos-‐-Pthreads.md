@@ -89,3 +89,20 @@ O código implementado deverá ser entregue (`commit` e `push`) até às 21h do 
 ## Entrega
 
 O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 26/05. Na sequência, os script de verificação será executado e a entrega confirmada.
+
+# EP10  - Max Min
+
+## Preparação
+
+1. Execute os passos de Preparação do EP 5 caso não tenham sido realizados.
+
+## Instruções
+
+1. Crie o arquivo `max_min.c` dentro da pasta `pthreads`.
+2. No arquivo `max_min.c` crie duas funções: `void serial_max_min()` e `void parallel_max_min(int num_threads)`.
+3. No arquivo `main.c` faça as chamadas das duas funções criadas.
+4. No arquivo `max_min.c`criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para buscar os valores máximo e mínimo de um vetor com $2^{27}$ elementos. Inicie cada posição do vetor com um valor randômico entre 0 e 1000. A função `void serial_max_min()` deve implementar uma busca serial no vetor. A função `void parallel_sequential_search(int num_threads)` deve implementar a busca paralela no vetor.
+
+## Entrega
+
+O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 02/06. Na sequência, os script de verificação será executado e a entrega confirmada.
