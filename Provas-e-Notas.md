@@ -1,22 +1,8 @@
 # [Repositório de Provas](https://www.overleaf.com/read/ggzjmhngxtmx#edfe09)
 
-# Cômputo de Notas
-
-- **VB:** Valor do Bimestre (10 pts)
-- **VP:** Valor da Prova (5 pts)
-- **NP:** Nota da Prova
-- **NE:** Nota Final de Todos Exercícios Práticos
-- **NB1:** Nota do Primeiro Bimestre
-- **NB2:** Nota do Segundo Bimestre
-
-$APS = \frac{NP}{VP}$
-
-$NB1 = \left\lceil TP0 + P1 + NE + APS \~ \right\rceil$
-
 | Símbolo | Significado |
 |:---:|:----|
 | x | Entregue  |
-| $\emptyset$ | Não entregue |
 | n | Não entregue **ou** Entregue fora da especificação **ou** Entregue mas não funciona **ou** Presença de código gerado por IA |
 
 ## 2º Bimestre
