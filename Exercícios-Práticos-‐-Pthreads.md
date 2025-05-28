@@ -106,3 +106,20 @@ O código implementado deverá ser entregue (`commit` e `push`) até às 21h do 
 ## Entrega
 
 O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 02/06. Na sequência, os script de verificação será executado e a entrega confirmada.
+
+# EP11  - Mutex Entradas Vetor
+
+## Preparação
+
+1. Execute os passos de Preparação do EP 5 caso não tenham sido realizados.
+
+## Instruções
+
+1. Crie o arquivo `mutex_sum_entries.c` dentro da pasta `pthreads`.
+2. No arquivo `mutex_sum_entries.c` crie uma função: `void mutex_sum_entries(int num_threads)`.
+3. No arquivo `main.c` faça a chamada da função criada e da função `void serial_sum_vector_entries()` do EP 6.
+4. No arquivo `mutex_sum_entries.c`criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para somar todas as posições de um vetor com $2^{27}$ elementos. Inicie cada posição do vetor com um valor randômico entre 0 e 1000. A função `void mutex_sum_entries(int num_threads)` deve implementar a busca paralela no vetor deve **obrigatoriamente** utilizar `mutex` para agregação das somas parciais de cada thread.
+
+## Entrega
+
+O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 09/06. Na sequência, os script de verificação será executado e a entrega confirmada.
