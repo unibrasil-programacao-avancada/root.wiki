@@ -18,7 +18,7 @@ No arquivo `threads_id.c`, escreva um código que crie 8 threads. Cada thread de
 
 O código implementado deverá ser entregue (`commit` e `push`) até às 20h do dia 29/04. Na sequência, os script de verificação será executado e a entrega confirmada.
 
-# EP 6 - Soma de Elementos de um Vetor
+# EP 6 - Soma Entradas Vetor
 
 ## Preparação
 
