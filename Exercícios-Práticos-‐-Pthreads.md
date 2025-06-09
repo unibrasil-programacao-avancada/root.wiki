@@ -123,3 +123,20 @@ O código implementado deverá ser entregue (`commit` e `push`) até às 21h do 
 ## Entrega
 
 O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 09/06. Na sequência, os script de verificação será executado e a entrega confirmada.
+
+# EP12  - Mutex Min Max
+
+## Preparação
+
+1. Execute os passos de Preparação do EP 5 caso não tenham sido realizados.
+
+## Instruções
+
+1. Crie o arquivo `mutex_min_max.c` dentro da pasta `pthreads`.
+2. No arquivo `mutex_min_max.c` crie uma função: `void parallel_mutex_min_max(int num_threads)`.
+3. No arquivo `main.c` crie uma função análoga à do EP 10 chamada `void serial_mutex_min_max()`. Ela deve encontrar os valores máximo e mínimode um  vetor preenchido com números inteiros aleatórios entre 0 e 1000.
+4. No arquivo `mutex_min_max.c`criado, escreva um programa usando pthreads que cria 8 threads e utiliza essas threads para encontrar os valores máximo e mínimo de um vetor com $2^{27}$ elementos preenchido com números inteiros aleatórios entre 0 e 1000. A função `void parallel_mutex_min_max(int num_threads)` deve implementar a busca paralela no vetor e deve **obrigatoriamente** utilizar `mutex` para a identificação dos valores máximo e mínimo de cada thread.
+
+## Entrega
+
+O código implementado deverá ser entregue (`commit` e `push`) até às 21h do dia 16/06. Na sequência, os script de verificação será executado e a entrega confirmada.
