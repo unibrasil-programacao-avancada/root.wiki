@@ -6,9 +6,7 @@
 | n | Não entregue **ou** Entregue fora da especificação **ou** Entregue mas não funciona **ou** Presença de código gerado por IA |
 
 ## EPs Revisados
-RA | EP5 | EP6 | EP7 | EP8 | EP9 | EP10 | EP11 | EP12 | Nota EPs |
-:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-2025106232 |   |   |   |   |   |  |  |  |  |
+
 
 
 ## 2º Bimestre
